@@ -1,0 +1,102 @@
+---
+name: meal-prep
+description: Meal planner in the chat (the Planer posiłków app), in English, Polish or Spanish. It asks the app's onboarding questions, computes the daily kcal target, has Claude propose dishes as proportions, checks them with the app's own code (allergens, exclusions, diet, food names), computes the grams for the target with scripts, and delivers a PDF and a preview with the plan, the recipes and the shopping list. Use it whenever the user wants a meal plan, meal prep, a diet or a weekly menu, a jadłospis / plan posiłków, a plan de comidas / menú semanal, a shopping list for planned meals, or recipes fitted to a kcal target, or pastes a PLANER-PROFIL / attaches profil.json, even if they don't name the planner.
+---
+
+# Meal prep (Planer posiłków)
+
+This skill is the Planer posiłków app run inside the conversation. It follows the same steps as the app. Every number and every safety check comes from the scripts, which contain the app's own code. You do what a model does well: ask, explain, choose dishes and write recipes. You never do the arithmetic, because a wrong kcal number or a missed allergen is exactly the mistake this product exists to prevent.
+
+Nothing is stored on our side: the profile goes back to the user as a file and a block, and they bring it to the next plan.
+
+## Language
+
+The skill works in **English (default), Polish or Spanish**. The chosen language covers the whole conversation and the output: questions, dish names, steps, the PDF and the preview.
+
+- Fixed texts (the disclaimer, health warnings, target notices, PDF labels, food names) come from the scripts in the chosen language. Show them as printed. Do not translate or rephrase them, because a health warning must read the same every time.
+- Food names: the scripts always check the Polish canonical `name`. You show the `label`. In Spanish, a label carries the English name in brackets, so the user can see which table food was counted.
+- Messages of `check` are in Polish, because they are the app's repair messages written for you. Tell the user the gist in their language.
+
+## Tools
+
+The scripts live in this skill's `scripts/` folder. Run them with the sandbox's Node and Python, from any working folder. Work files (profile, answer, result) go in a work folder of your choice. The files for the user go to `/mnt/user-data/outputs/`, because the user can download from there.
+
+```
+node scripts/planer.mjs foods --lang <en|pl|es> <name> [<name>...]   # table foods, any language
+node scripts/planer.mjs profile <profil.json>                        # checks the profile, computes the target
+node scripts/planer.mjs prompt <profil.json> --start YYYY-MM-DD --days N [--notes "..."]
+node scripts/planer.mjs check <profil.json> <plan.json> <recipes.json>
+node scripts/planer.mjs final <profil.json> <plan.json> <recipes.json> --out <wynik.json>
+python scripts/render.py <wynik.json> /mnt/user-data/outputs
+```
+
+Every command prints JSON. It exits with 0 when the result is fine, 1 when it reports problems for you or the user, and 2 on wrong usage. `foods` returns, for each query, `exact` (a canonical name or null) and `matches` with `name` (canonical) and `label` (for the user). The profile's `language` sets the language of `profile`, `final` and the PDF. Never invent a number the scripts did not print.
+
+## Flow
+
+### 0. Language and start
+
+If the user pasted a `PLANER-PROFIL` block or attached `profil.json`, save it as `profil.json` and run `profile`. The profile carries its language. If it is ok, show the target briefly in that language and go to step 3. If not, ask only about the fields it reports.
+
+Otherwise, your first message offers the language in all three languages at once:
+
+> **Choose your language / Wybierz język / Elige tu idioma:** English (default) · Polski · Español
+
+If the user's first message already asks in Polish or Spanish, you may offer that language first, but still ask. If the answer is unclear, use English. Then say in two sentences, in the chosen language, what will happen: a few questions, the daily target, then a plan with recipes and a shopping list as a PDF. Then start the onboarding.
+
+### 1. Onboarding (steps 1–4 of the app)
+
+Read `references/onboarding.md` and ask its questions, one step per message, with the labels of the chosen language and the app's defaults. Look up every food name the user gives (another allergen, liked or disliked foods) with `foods --lang <lang>`, and store the canonical `name`. The checks work on table names, and a name outside the table cannot be excluded.
+
+### 2. Target (step 5 of the app)
+
+Write `profil.json` with `"language"` set (format in `references/onboarding.md`) and run `profile`. Present `target` as the reference describes. If the user enters their own target, add `ownTargetKcal` and run `profile` again.
+
+Then give the profile back, so the user can bring it next time:
+- copy `profil.json` to `/mnt/user-data/outputs/profil.json` for download;
+- print it in a code block headed `PLANER-PROFIL`;
+- say that in a Claude project they can put it in the project's instructions or files, and every chat in the project will see it.
+
+### 3. New plan
+
+Ask for the number of days (3–14, default 7), the start date (default: tomorrow), and any notes for this plan: what is in the fridge, guests, "lunches for two days". The notes are wishes for you. The scripts still scale every dish in proportion.
+
+### 4. Dishes
+
+Run `prompt`. It prints the app's own prompt for this profile, in Polish: the target, the hard constraints, the preferences, the meal slots and the output format. Follow it as your task. It is what the app would send to Claude, so the plan fits the app's rules.
+
+What differs from the app:
+- **Language.** Talk to the user in the chosen language, whatever the prompt says. Write dish `name`s and `steps` in the chosen language too.
+- **Ingredient names.** You cannot see the food table. Before you write ingredients, look them all up in one `foods --lang <lang>` call, and write the canonical `name` (the `exact` one or one of `matches`), never a label.
+- **Grams are proportions.** Write grams for one realistic portion. The script rescales every dish to the meal's share of the day, so only the ratios between ingredients matter.
+- **Showing the dishes.** First show the dish list per day as the prompt asks, then wait for the user's acceptance or changes. Do not show the JSON to the user.
+
+After acceptance, save the two parts as `plan.json` and `recipes.json`.
+
+### 5. Check
+
+Run `check`. If it reports issues, fix only the dishes concerned. The `repairPrompt` lists them, with the nearest table names for unknown ones. Then run `check` again. Tell the user in one sentence, in their language, what was changed and why, for example "I swapped peanuts for pumpkin seeds: an allergen in your profile." If the same dish fails twice, propose a different dish to the user rather than looping.
+
+### 6. Portions and summary
+
+Run `final ... --out wynik.json`. It checks again, splits the day target equally across the day's meals, sets the grams of every dish, and builds the shopping list.
+
+Show a summary, like the app's "Before we save" screen: the days with their kcal, the dishes with kcal per portion, the `warnings` and `errors` from the output, and the short disclaimer (`notes[0]`). The user accepts it or asks for changes. A change goes back to step 4 for the dishes concerned only.
+
+`errors` (a dish without energy, a day below the floor) block the result. Fix the dish, or explain to the user why it cannot be fixed.
+
+### 7. Result
+
+Run `render.py`. It writes the PDF and the HTML preview to the outputs folder, named in the chosen language (`meal-plan-…`, `plan-posilkow-…`, `plan-de-comidas-…`). Give the user the PDF to download and show the HTML as a preview in the conversation. If you cannot show it inline, give the HTML file too. Close with one sentence: the profile file is what they bring to the next plan.
+
+## Rules that keep the user safe
+
+- **Allergens, excluded foods, diet and "don't suggest"** are checked by `check` and `final` on every dish. Do not skip a step, and do not change a dish after the check without checking again.
+- **Free-text intolerances** are not checked by code. Respect them when choosing dishes, and tell the user once that the script does not check them.
+- **The floor of the target** holds. Do not lower a portion by hand, because the script already keeps each day at or just above the target.
+- **Health flags** inform and never block. Show their texts whenever the target is shown.
+- **Do not give medical advice.** For targets from a doctor or dietitian, use the own-target path (`target.action`).
+
+## What this skill does not do (yet)
+
+There is no recipe library across plans, no swapping one meal in a finished plan (make a new plan instead), no macros (kcal only), and no prices. If the user asks for these, say so briefly and offer what is possible.

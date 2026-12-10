@@ -10503,33 +10503,81 @@ function targetView(profile) {
   };
 }
 
+// src/sourcing.ts
+var MIN_PROTEIN_PER_100KCAL = 5;
+var MIN_PROTEIN_G = 5;
+var MAX_SALT_G = 1.5;
+var NOT_A_SOURCE = /* @__PURE__ */ new Set(["\u017Celatyna", "dro\u017Cd\u017Ce suszone", "kakao"]);
+function allowedFor(profile, food) {
+  if (profile.dietType !== "omnivore" && !food.dietTags.includes(profile.dietType)) return false;
+  if (food.allergens.some((a) => profile.allergens.includes(a))) return false;
+  if (profile.excludedFoods.includes(food.name) || profile.taste.dislikedFoods.includes(food.name)) return false;
+  return !("retired" in food && food.retired);
+}
+function proteinSources(profile, table, nutrients) {
+  return table.foods.filter((food) => allowedFor(profile, food) && !NOT_A_SOURCE.has(food.name) && !("seasoning" in food && food.seasoning)).flatMap((food) => {
+    const n = nutrients.per100g(food.name);
+    const kcal = food.nutrients.kcalPer100g;
+    if (!n || n.protein === null || n.protein < MIN_PROTEIN_G || kcal <= 0) return [];
+    if (n.salt !== null && n.salt > MAX_SALT_G) return [];
+    const per100kcal = Math.round(n.protein / kcal * 1e3) / 10;
+    if (per100kcal < MIN_PROTEIN_PER_100KCAL) return [];
+    return [{ name: food.name, proteinPer100kcal: per100kcal, proteinPer100g: n.protein, keeps: !food.perishable }];
+  }).sort((a, b) => b.proteinPer100kcal - a.proteinPer100kcal || a.name.localeCompare(b.name, "pl"));
+}
+function singleUsePerishables(meals, recipes, table) {
+  const byId = new Map(recipes.map((r) => [r.id, r]));
+  const uses = /* @__PURE__ */ new Map();
+  for (const meal of meals) {
+    const recipe = byId.get(meal.recipe);
+    if (!recipe) continue;
+    for (const name of new Set(recipe.ingredients.map((l) => table.canonicalName(l.ingredient) ?? l.ingredient))) {
+      const u = uses.get(name);
+      uses.set(name, { count: (u?.count ?? 0) + 1, dish: u?.dish ?? recipe.name });
+    }
+  }
+  return [...uses.entries()].filter(([name, u]) => {
+    const food = table.get(name);
+    return u.count === 1 && food?.perishable === true && !("seasoning" in food && food.seasoning);
+  }).map(([ingredient, u]) => ({ ingredient, dish: u.dish })).sort((a, b) => a.ingredient.localeCompare(b.ingredient, "pl"));
+}
+
 // src/plan.ts
 var NO_LIBRARY = /* @__PURE__ */ new Map();
 function importIdFor(startDate) {
   return `${startDate}-czat`;
 }
-function macroBrief(profile) {
+function planBrief(profile, table, nutrients) {
   const kcal = kcalTarget(profile).targetKcal;
   const m = profileMacroTargets(profile);
   const n = profile.taste.mealsPerDay;
+  const all = proteinSources(profile, table, nutrients);
+  const list2 = (xs) => xs.map((s) => `${s.name} ${String(s.proteinPer100kcal)}`).join(", ") || "none";
+  const fresh = list2(all.filter((s) => !s.keeps));
+  const keeps = list2(all.filter((s) => s.keeps));
   const lines = [
     "",
-    "## Weights and macros (added by the meal-prep skill)",
+    "## Weights, protein, waste and cost (added by the meal-prep skill)",
     "",
     '- Every `grams` is the raw weight of the food as the table names it: grains, rice, pasta and dry pulses weighed dry, meat and fish raw. Use the canned or cooked table food (for example "ciecierzyca z puszki") when that is what goes into the dish.'
   ];
   if (m.enabled) {
     lines.push(
       `- Day targets: ${kcal} kcal, protein ${m.protein} g (${m.pct.protein}% of energy), carbohydrates ${m.carbs} g (${m.pct.carbs}%), fat ${m.fat} g (${m.pct.fat}%). With ${n} meals a day each meal aims at about ${Math.round(m.protein / n)} g protein, ${Math.round(m.carbs / n)} g carbohydrates and ${Math.round(m.fat / n)} g fat.`,
-      "- The script sets the final grams and may move each ingredient up to \xB150% from your proportions toward these targets, so write proportions that are already close: give every meal a clear protein source, and keep about the target energy shares in each dish.",
+      `- Reach protein by choosing foods, not by amounts: build every meal, breakfast and snacks included, around a protein source, so each dish gets about ${m.pct.protein}% of its energy from protein. A dish of rice, pasta, bread or fruit cannot reach it, however it is scaled. The script then moves each ingredient up to \xB150% from your proportions toward the targets; that fine-tunes a balanced dish, it does not fix an unbalanced one.`,
       `- Limits for each day: fibre at least ${m.fibreMin} g (vegetables, wholegrains, pulses), saturated fat below ${m.saturatedFatMax} g, salt below ${m.saltMax} g.`
     );
   } else {
-    lines.push("- Macro targets are off for this profile (a health flag is set). Choose balanced dishes; the script only reports protein, carbohydrates and fat.");
+    lines.push("- Macro targets are off for this profile (a health flag is set). Still give every meal a protein source; the script only reports protein, carbohydrates and fat.");
   }
+  lines.push(
+    `- Protein sources this profile may eat (g protein per 100 kcal; at least 20% of energy from protein). Fresh: ${fresh}. Keep without a fridge: ${keeps}. Lean meat and fish give the most protein per kcal; eggs, dairy and pulses are cheaper and pulses keep, so mix them in where the diet allows.`,
+    "- Waste: plan from a short shopping list. Use each perishable food (fresh meat, fish, dairy, vegetables, fruit) in at least two meals, or repeat a dish on two or three days (cook once, eat twice); the check reports perishables only one meal uses. Prefer foods that keep (dry grains and pulses, canned fish and pulses, frozen vegetables, eggs, root vegetables) for the rest.",
+    "- Cost: there are no prices in the data, so choose like a careful shopper: affordable staples (eggs, pulses, oats, chicken, curd cheese, canned fish, seasonal or frozen vegetables) before expensive ones (beef tenderloin, shrimp, salmon every day, nuts as a main ingredient), and no expensive food for one meal only."
+  );
   return lines.join("\n");
 }
-function planPrompt(profile, request, table) {
+function planPrompt(profile, request, table, nutrients) {
   const target = kcalTarget(profile);
   return `${buildMetaprompt({
     importId: importIdFor(request.startDate),
@@ -10542,7 +10590,7 @@ function planPrompt(profile, request, table) {
     notes: [],
     ...request.notes?.trim() ? { context: request.notes.trim() } : {}
   }).text}
-${macroBrief(profile)}`;
+${planBrief(profile, table, nutrients)}`;
 }
 function view(issue, severity) {
   return { code: issue.code, severity, path: issue.path, message: formatMessagePl(issue) ?? issue.code };
@@ -10579,7 +10627,8 @@ function checkAnswer(inputs, profile, table, nutrients) {
     issues: [],
     repairPrompt: "",
     accepted: result,
-    macros: dishMacros(result.recipes, profileMacroTargets(profile), table, nutrients)
+    macros: dishMacros(result.recipes, profileMacroTargets(profile), table, nutrients),
+    waste: singleUsePerishables(result.plan.days.flatMap((d) => d.meals), result.recipes, table)
   };
 }
 function dayLabel(date, weekdays) {
@@ -10825,7 +10874,7 @@ function run2(argv) {
       }
       const profile = profileOf(args[0]);
       if (typeof profile === "number") return profile;
-      process.stdout.write(`${planPrompt(profile, { startDate: start, days, ...notes ? { notes } : {} }, table)}
+      process.stdout.write(`${planPrompt(profile, { startDate: start, days, ...notes ? { notes } : {} }, table, nutrients)}
 `);
       return 0;
     }
@@ -10833,7 +10882,13 @@ function run2(argv) {
       const profile = profileOf(args.shift());
       if (typeof profile === "number") return profile;
       const result = checkAnswer(answerInputs(args), profile, table, nutrients);
-      print({ ok: result.ok, issues: result.issues, repairPrompt: result.repairPrompt, ...result.macros ? { macros: result.macros } : {} });
+      print({
+        ok: result.ok,
+        issues: result.issues,
+        repairPrompt: result.repairPrompt,
+        ...result.macros ? { macros: result.macros } : {},
+        ...result.waste ? { waste: result.waste } : {}
+      });
       return result.ok ? 0 : 1;
     }
     case "final": {

@@ -69,16 +69,21 @@ What differs from the app:
 - **Language.** Talk to the user in the chosen language, whatever the prompt says. Write dish `name`s and `steps` in the chosen language too.
 - **Ingredient names.** You cannot see the food table. Before you write ingredients, look them all up in one `foods --lang <lang>` call, and write the canonical `name` (the `exact` one or one of `matches`), never a label.
 - **Grams are proportions, of raw weights.** Write grams for one realistic portion. The script rescales every dish to the meal's share of the day, so the ratios between ingredients matter most. Every amount is the raw weight of the food as the table names it: grains, rice, pasta and dry pulses weighed dry, meat and fish raw. If the dish uses canned or cooked pulses, pick that table food (e.g. `ciecierzyca z puszki`). Write steps that say what to weigh before cooking.
-- **Macros.** The end of the prompt (in English) gives the day's protein, carbohydrates and fat. The script may move each ingredient by up to ±50% toward them, so build each dish close to the target shares: a clear protein source in every meal, vegetables or wholegrains for fibre.
-- **Showing the dishes.** First show the dish list per day as the prompt asks, then wait for the user's acceptance or changes. Do not show the JSON to the user.
-
-After acceptance, save the two parts as `plan.json` and `recipes.json`.
+- **Protein comes from the foods you choose.** The end of the prompt (in English) gives the day's protein, carbohydrates and fat, and the protein sources this user may eat. Build every meal, breakfast and snacks included, around one of them. Rice, pasta, bread or fruit cannot carry a meal's protein however the script scales them: it moves each ingredient by at most ±50%, which fine-tunes a balanced dish and nothing more. Add vegetables or wholegrains for fibre.
+- **Little waste, sensible cost.** Plan from a short shopping list: use each fresh food in at least two meals, or serve a dish on two or three days (cook once, eat twice). Prefer foods that keep (dry pulses and grains, canned fish, frozen vegetables, eggs) and affordable staples over expensive one-off items. There are no prices in the data; judge cost as a careful shopper would.
+- **Check before you show.** Save your draft as `plan.json` and `recipes.json` and run `check` (step 5) before showing anything, so the user only sees dishes that pass and are balanced.
+- **Showing the dishes.** Show the dish list per day as the prompt asks, then wait for the user's acceptance or changes. Do not show the JSON to the user. A change by the user goes through `check` again.
 
 ### 5. Check
 
 Run `check`. If it reports issues, fix only the dishes concerned. The `repairPrompt` lists them, with the nearest table names for unknown ones. Then run `check` again. Tell the user in one sentence, in their language, what was changed and why, for example "I swapped peanuts for pumpkin seeds: an allergen in your profile." If the same dish fails twice, propose a different dish to the user rather than looping.
 
-When `check` is ok, read `macros`: each dish's share of energy from protein, carbohydrates and fat in your proportions, against `macros.target`. For a dish in `macros.lowProtein`, raise its protein source (or add one) and run `check` again. Do this silently, once; it is fine-tuning, not a problem to report.
+When `check` is ok, read two more fields and fix what they report before the user sees the plan:
+
+- `macros`: each dish's share of energy from protein, carbohydrates and fat, against `macros.target`. Every dish in `macros.lowProtein` must change: add or enlarge a protein source from the prompt's list, or replace the dish. Scaling cannot fix it.
+- `waste`: fresh foods only one meal uses. Use each one in another meal too, repeat the dish on another day, or swap it for a food that keeps or one already on the list.
+
+Run `check` again after the changes. Up to two rounds; if a dish still cannot fit (for example a breakfast the user insists on), keep it and say so in one sentence when you show the plan.
 
 ### 6. Portions and summary
 

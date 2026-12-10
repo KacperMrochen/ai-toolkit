@@ -36,6 +36,7 @@ pip install reportlab
 
 - **Weights are raw:** grains, rice, pasta and pulses dry, meat and fish before cooking, as the table lists them.
 - **Portions:** each meal gets an equal share of the day. Every ingredient may move up to ±50 % from the recipe's proportions to bring protein, carbohydrates and fat close to the targets; kcal always meets the target.
+- **Food choice:** the model gets the protein sources you may eat (filtered by diet, allergens and dislikes, ranked by protein per kcal) and builds every meal around one. Dishes too low in protein, and fresh foods used in only one meal, are flagged and fixed before you see the plan. There are no prices in the data, so cost is guided by sensible choices (staples, foods that keep), not computed.
 - **Health flags** (kidney disease, diabetes, pregnancy, under 18, eating disorder history) switch the macro targets off: the plan shows the values but leaves the targets to a doctor or dietitian.
 
 Credits and the exact source file: [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md).

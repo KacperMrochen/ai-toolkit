@@ -6,7 +6,7 @@ Skills I use to automate day-to-day work with AI agents and chatbots. They follo
 
 | Skill | What it does | ZIP |
 |---|---|---|
-| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. | [meal-prep.zip](https://raw.githubusercontent.com/KacperMrochen/ai-toolkit/main/dist/meal-prep.zip) |
+| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. | [meal-prep.zip](https://raw.githubusercontent.com/KacperMrochen/ai-toolkit/main/skills/meal-prep.zip) |
 
 Each skill's folder has its own README with what it needs and how to use it.
 
@@ -14,7 +14,7 @@ Each skill's folder has its own README with what it needs and how to use it.
 
 The steps below use `<skill>` for the skill's folder name, for example `meal-prep`.
 
-**Chat apps (Claude, ChatGPT), including on a phone:** download the skill's ZIP from the table above, or from `dist/<skill>.zip`. It's ready to upload, so you don't need a clone or a computer.
+**Chat apps (Claude, ChatGPT), including on a phone:** download the skill's ZIP from the table above, or from `skills/<skill>.zip`. It's ready to upload, so you don't need a clone or a computer.
 
 **Agents on your machine (Claude Code, Gemini CLI, …):** get the skill folder from a clone:
 

@@ -9920,6 +9920,8 @@ var PL = {
   diets: { omnivore: "wszystko", vegetarian: "wegetaria\u0144ska", pescatarian: "pescowegetaria\u0144ska", vegan: "wega\u0144ska" },
   slots: { breakfast: "\u015Bniadanie", secondBreakfast: "drugie \u015Bniadanie", lunch: "obiad", snack: "przek\u0105ska", dinner: "kolacja" },
   weekdays: ["niedziela", "poniedzia\u0142ek", "wtorek", "\u015Broda", "czwartek", "pi\u0105tek", "sobota"],
+  portionWeight: (g) => `Porcja ${g} g`,
+  heavyMeal: (d, g, m) => `${d}: porcja wa\u017Cy ${g} g surowych produkt\xF3w, wi\u0119cej ni\u017C ${m} g na posi\u0142ek. Warto doda\u0107 sk\u0142adnik bardziej kaloryczny albo zwi\u0119kszy\u0107 liczb\u0119 posi\u0142k\xF3w.`,
   noEnergy: (d) => `Danie \u201E${d}\u201D nie ma kalorii, wi\u0119c nie da si\u0119 ustali\u0107 porcji. Zmie\u0144 sk\u0142adniki.`,
   belowFloor: (day, k, f) => `${day}: ${k} kcal, poni\u017Cej minimum ${f} kcal.`,
   outOfRange: (day, k, min, max) => `${day}: ${k} kcal, poza zakresem ${min}\u2013${max} kcal.`,
@@ -10021,6 +10023,8 @@ var EN = {
   diets: { omnivore: "everything", vegetarian: "vegetarian", pescatarian: "pescatarian", vegan: "vegan" },
   slots: { breakfast: "breakfast", secondBreakfast: "second breakfast", lunch: "lunch", snack: "snack", dinner: "dinner" },
   weekdays: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  portionWeight: (g) => `Portion ${g} g`,
+  heavyMeal: (d, g, m) => `${d}: one portion weighs ${g} g of raw food, more than ${m} g a meal. Add a more energy-dense ingredient or have more meals a day.`,
   noEnergy: (d) => `The dish \u201C${d}\u201D has no calories, so its portion cannot be set. Change its ingredients.`,
   belowFloor: (day, k, f) => `${day}: ${k} kcal, below the minimum of ${f} kcal.`,
   outOfRange: (day, k, min, max) => `${day}: ${k} kcal, outside the range ${min}\u2013${max} kcal.`,
@@ -10122,6 +10126,8 @@ var ES = {
   diets: { omnivore: "de todo", vegetarian: "vegetariana", pescatarian: "pescetariana", vegan: "vegana" },
   slots: { breakfast: "desayuno", secondBreakfast: "media ma\xF1ana", lunch: "comida", snack: "merienda", dinner: "cena" },
   weekdays: ["domingo", "lunes", "martes", "mi\xE9rcoles", "jueves", "viernes", "s\xE1bado"],
+  portionWeight: (g) => `Raci\xF3n ${g} g`,
+  heavyMeal: (d, g, m) => `${d}: una raci\xF3n pesa ${g} g de alimentos crudos, m\xE1s de ${m} g por comida. A\xF1ade un ingrediente m\xE1s energ\xE9tico o haz m\xE1s comidas al d\xEDa.`,
   noEnergy: (d) => `El plato \xAB${d}\xBB no tiene calor\xEDas, as\xED que no se puede fijar su raci\xF3n. Cambia sus ingredientes.`,
   belowFloor: (day, k, f) => `${day}: ${k} kcal, por debajo del m\xEDnimo de ${f} kcal.`,
   outOfRange: (day, k, min, max) => `${day}: ${k} kcal, fuera del rango ${min}\u2013${max} kcal.`,
@@ -10255,12 +10261,18 @@ function mealTargetKcal(dayTargetKcal, mealsInDay) {
   return Math.round(dayTargetKcal / mealsInDay);
 }
 var BALANCE_RANGE = { min: 0.5, max: 1.5 };
+var MAX_MEAL_GRAMS = 800;
+function projectedGrams(base, targetKcal, foods) {
+  const kcal = recipeKcal(base, foods);
+  const grams = base.reduce((s, l) => s + l.grams, 0);
+  return kcal > 0 ? Math.round(grams * targetKcal / kcal) : 0;
+}
 function scalePortion(base, targetKcal, foods, balance) {
   const baseKcal = recipeKcal(base, foods);
   if (baseKcal <= 0) throw new RangeError("the dish has no energy and cannot be scaled");
   const factor = targetKcal / baseKcal;
   const proportional = base.map((line2) => line2.grams * factor);
-  const ideal = balance === void 0 ? proportional : balanceGrams(base, proportional, targetKcal, foods, balance);
+  const ideal = balance?.macros === void 0 && balance?.maxGrams === void 0 ? proportional : balanceGrams(base, proportional, targetKcal, foods, balance);
   const lines = base.map((line2, i) => ({
     ingredient: line2.ingredient,
     grams: line2.grams === 0 ? 0 : roundDown(ideal[i])
@@ -10277,18 +10289,20 @@ function scalePortion(base, targetKcal, foods, balance) {
 }
 var MACROS = ["protein", "carbs", "fat"];
 var ENERGY_WEIGHT = 200;
+var WEIGHT_LIMIT_WEIGHT = 50;
 var STAY_CLOSE_WEIGHT = 0.05;
 var SWEEPS = 300;
 function balanceGrams(base, proportional, targetKcal, foods, balance) {
   const kcalPer100 = (name) => foods.get(foods.canonicalName(name) ?? name)?.nutrients.kcalPer100g ?? 0;
   const energy = base.map((l, i) => proportional[i] * kcalPer100(l.ingredient) / 100);
-  const macro = MACROS.map(
-    (m) => base.map((l, i) => proportional[i] * (balance.nutrients.per100g(l.ingredient)?.[m] ?? 0) / 100)
-  );
-  const targets = MACROS.map((m) => Math.max(balance.targets[m], 1));
+  const m = balance.macros;
+  const macro = m === void 0 ? [] : MACROS.map((k) => base.map((l, i) => proportional[i] * (m.nutrients.per100g(l.ingredient)?.[k] ?? 0) / 100));
+  const targets = m === void 0 ? [] : MACROS.map((k) => Math.max(m.targets[k], 1));
+  const cap = balance.maxGrams;
   const movable = base.map((l, i) => l.grams > 0 && energy[i] > 0);
   const r = base.map(() => 1);
   let kcal = energy.reduce((s, e) => s + e, 0);
+  let grams = proportional.reduce((s, g) => s + g, 0);
   const sums = macro.map((row) => row.reduce((s, v) => s + v, 0));
   for (let sweep = 0; sweep < SWEEPS; sweep += 1) {
     for (let i = 0; i < r.length; i += 1) {
@@ -10298,19 +10312,29 @@ function balanceGrams(base, proportional, targetKcal, foods, balance) {
       const kRest = kcal - energy[i] * r[i];
       a += ENERGY_WEIGHT * energy[i] ** 2 / targetKcal ** 2;
       b += 2 * ENERGY_WEIGHT * energy[i] * (kRest - targetKcal) / targetKcal ** 2;
-      MACROS.forEach((_, m) => {
-        const c = macro[m][i];
-        const rest = sums[m] - c * r[i];
-        a += c ** 2 / targets[m] ** 2;
-        b += 2 * c * (rest - targets[m]) / targets[m] ** 2;
+      macro.forEach((row, k) => {
+        const c = row[i];
+        const rest = sums[k] - c * r[i];
+        a += c ** 2 / targets[k] ** 2;
+        b += 2 * c * (rest - targets[k]) / targets[k] ** 2;
       });
-      const next = Math.min(BALANCE_RANGE.max, Math.max(BALANCE_RANGE.min, -b / (2 * a)));
+      const clamp = (x) => Math.min(BALANCE_RANGE.max, Math.max(BALANCE_RANGE.min, x));
+      let next = clamp(-b / (2 * a));
+      const g = proportional[i];
+      const gRest = grams - g * r[i];
+      if (cap !== void 0 && gRest + g * next > cap) {
+        const aw = a + WEIGHT_LIMIT_WEIGHT * g ** 2 / cap ** 2;
+        const bw = b + 2 * WEIGHT_LIMIT_WEIGHT * g * (gRest - cap) / cap ** 2;
+        const withLimit = clamp(-bw / (2 * aw));
+        next = gRest + g * withLimit < cap ? clamp((cap - gRest) / g) : withLimit;
+      }
       const delta = next - r[i];
       if (delta === 0) continue;
       r[i] = next;
       kcal += energy[i] * delta;
-      MACROS.forEach((_, m) => {
-        sums[m] = sums[m] + macro[m][i] * delta;
+      grams += g * delta;
+      macro.forEach((row, k) => {
+        sums[k] = sums[k] + row[i] * delta;
       });
     }
   }
@@ -10570,7 +10594,9 @@ function planBrief(profile, table, nutrients) {
   } else {
     lines.push("- Macro targets are off for this profile (a health flag is set). Still give every meal a protein source; the script only reports protein, carbohydrates and fat.");
   }
+  const mealKcal = Math.round(kcal / n);
   lines.push(
+    `- Weight: each meal is about ${mealKcal} kcal and should weigh at most ${MAX_MEAL_GRAMS} g of raw food, so a dish needs at least ${Math.ceil(mealKcal / MAX_MEAL_GRAMS * 100)} kcal per 100 g of its raw ingredients. Watery foods (soups, salads, vegetables, fruit, milk) are light on energy: pair them with grains, pulses, bread, cheese, nuts or oil rather than making them the whole meal. The check reports dishes that would be too heavy.`,
     `- Protein sources this profile may eat (g protein per 100 kcal; at least 20% of energy from protein). Fresh: ${fresh}. Keep without a fridge: ${keeps}. Lean meat and fish give the most protein per kcal; eggs, dairy and pulses are cheaper and pulses keep, so mix them in where the diet allows.`,
     "- Waste: plan from a short shopping list. Use each perishable food (fresh meat, fish, dairy, vegetables, fruit) in at least two meals, or repeat a dish on two or three days (cook once, eat twice); the check reports perishables only one meal uses. Prefer foods that keep (dry grains and pulses, canned fish and pulses, frozen vegetables, eggs, root vegetables) for the rest.",
     "- Cost: there are no prices in the data, so choose like a careful shopper: affordable staples (eggs, pulses, oats, chicken, curd cheese, canned fish, seasonal or frozen vegetables) before expensive ones (beef tenderloin, shrimp, salmon every day, nuts as a main ingredient), and no expensive food for one meal only."
@@ -10594,6 +10620,20 @@ ${planBrief(profile, table, nutrients)}`;
 }
 function view(issue, severity) {
   return { code: issue.code, severity, path: issue.path, message: formatMessagePl(issue) ?? issue.code };
+}
+function heavyDishes(accepted, targetKcal, table) {
+  const byId = new Map(accepted.recipes.map((r) => [r.id, r]));
+  const worst = /* @__PURE__ */ new Map();
+  for (const day of accepted.plan.days) {
+    const mealKcal = mealTargetKcal(targetKcal, day.meals.length);
+    for (const meal of day.meals) {
+      const recipe = byId.get(meal.recipe);
+      if (!recipe) continue;
+      const grams = projectedGrams(recipe.ingredients, mealKcal, table);
+      worst.set(recipe.id, Math.max(worst.get(recipe.id) ?? 0, grams));
+    }
+  }
+  return [...worst.entries()].filter(([, grams]) => grams > MAX_MEAL_GRAMS).map(([id, grams]) => ({ name: byId.get(id).name, grams, max: MAX_MEAL_GRAMS }));
 }
 var LOW_PROTEIN_POINTS = 8;
 function dishMacros(recipes, targets, table, nutrients) {
@@ -10628,7 +10668,8 @@ function checkAnswer(inputs, profile, table, nutrients) {
     repairPrompt: "",
     accepted: result,
     macros: dishMacros(result.recipes, profileMacroTargets(profile), table, nutrients),
-    waste: singleUsePerishables(result.plan.days.flatMap((d) => d.meals), result.recipes, table)
+    waste: singleUsePerishables(result.plan.days.flatMap((d) => d.meals), result.recipes, table),
+    heavy: heavyDishes(result, kcalTarget(profile).targetKcal, table)
   };
 }
 function dayLabel(date, weekdays) {
@@ -10681,7 +10722,10 @@ function finalPlan(inputs, profile, table, nutrients, coreCommit) {
       if (variant === void 0 && recipe !== void 0) {
         try {
           const base = recipe.ingredients.map((l) => ({ ingredient: l.ingredient, grams: l.grams }));
-          const balance = macroTargets2.enabled ? { targets: mealMacroTargets(macroTargets2, day.meals.length), nutrients } : void 0;
+          const balance = {
+            maxGrams: MAX_MEAL_GRAMS,
+            ...macroTargets2.enabled ? { macros: { targets: mealMacroTargets(macroTargets2, day.meals.length), nutrients } } : {}
+          };
           const portion = scalePortion(base, mealTarget, table, balance);
           const n = (variantCount.get(recipe.id) ?? 0) + 1;
           variantCount.set(recipe.id, n);
@@ -10736,6 +10780,11 @@ function finalPlan(inputs, profile, table, nutrients, coreCommit) {
     }
   }
   const variantList = [...variants.values()];
+  const portionGrams = (v) => v.lines.reduce((s, l) => s + l.grams, 0);
+  for (const v of variantList) {
+    const grams = portionGrams(v);
+    if (grams > MAX_MEAL_GRAMS) warnings.push(t.heavyMeal(v.recipe.name, grams, MAX_MEAL_GRAMS));
+  }
   const recipeOf = (ref) => {
     const v = variantList.find((x) => x.ref === ref);
     return v && { ...v.recipe, id: v.ref, kcal: v.kcal, ingredients: v.lines.map((l, i) => ({ ...v.recipe.ingredients[i], grams: l.grams })) };
@@ -10776,7 +10825,8 @@ function finalPlan(inputs, profile, table, nutrients, coreCommit) {
       timeMin: v.recipe.timeMin,
       kcal: v.kcal,
       nutrition: v.totals,
-      nutritionLine: nutritionLine(v.totals, profile.language),
+      nutritionLine: `${t.portionWeight(portionGrams(v))} \xB7 ${nutritionLine(v.totals, profile.language)}`,
+      grams: portionGrams(v),
       portions: v.count,
       ingredients: v.lines.map((l) => ({ name: l.ingredient, label: label(l.ingredient), grams: l.grams })),
       meta: t.pdf.recipeMeta(v.kcal, v.recipe.timeMin, v.count),
@@ -10887,7 +10937,8 @@ function run2(argv) {
         issues: result.issues,
         repairPrompt: result.repairPrompt,
         ...result.macros ? { macros: result.macros } : {},
-        ...result.waste ? { waste: result.waste } : {}
+        ...result.waste ? { waste: result.waste } : {},
+        ...result.heavy ? { heavy: result.heavy } : {}
       });
       return result.ok ? 0 : 1;
     }

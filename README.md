@@ -6,7 +6,7 @@ Skills I use to automate day-to-day work with AI agents and chatbots. They follo
 
 | Skill | What it does | ZIP |
 |---|---|---|
-| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. | [meal-prep.zip](https://github.com/KacperMrochen/ai-toolkit/raw/main/dist/meal-prep.zip) |
+| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. | [meal-prep.zip](https://raw.githubusercontent.com/KacperMrochen/ai-toolkit/main/dist/meal-prep.zip) |
 
 Each skill's folder has its own README with what it needs and how to use it.
 

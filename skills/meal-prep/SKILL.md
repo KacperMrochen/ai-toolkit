@@ -91,7 +91,7 @@ Run `check` again after the changes. Up to two rounds; if a dish still cannot fi
 
 Run `final ... --out result.json`. It checks again, splits the day target equally across the day's meals, sets the grams of every dish, and builds the shopping list.
 
-Show a summary, like the app's "Before we save" screen: the days with their kcal and nutrition line, the dishes with kcal per portion, the `average` table (average day against the targets), the `warnings` and `errors` from the output, and the short disclaimer (`notes[0]`).
+Show a summary, like the app's "Before we save" screen: the days with their kcal and nutrition line, the dishes with kcal per portion, the `average` table (average day against the targets), the `warnings` and `errors` from the output, the short disclaimer (`notes[0]`) and the note that values and portions are estimates (`notes[1]`).
 
 Macro `warnings` (protein below target, too much salt, little fibre…) never block. If protein is low on most days, offer to strengthen the dishes concerned (back to step 4); otherwise show them and let the user decide. The user accepts it or asks for changes. A change goes back to step 4 for the dishes concerned only.
 

@@ -9885,6 +9885,7 @@ function foodNamesIndex() {
 var PL = {
   disclaimerFull: "To nie jest porada medyczna. Cel kcal to orientacyjne wyliczenie ze wzoru i nie zast\u0119puje konsultacji z lekarzem lub dietetykiem.",
   disclaimerShort: "To nie jest porada medyczna.",
+  estimateNote: "Warto\u015Bci od\u017Cywcze i porcje s\u0105 szacunkowe: to sugerowany sk\u0142ad, wyliczony ze \u015Brednich warto\u015Bci tabeli Ciqual. Konkretne produkty mog\u0105 si\u0119 nieco r\xF3\u017Cni\u0107.",
   healthFlags: {
     kidneyDisease: "Choroba nerek: zalecenia \u017Cywieniowe ustala lekarz lub dietetyk. Planer liczy tylko kalorie i nie uwzgl\u0119dnia bia\u0142ka, potasu, fosforu ani p\u0142yn\xF3w.",
     diabetes: "Cukrzyca: zalecenia \u017Cywieniowe ustala lekarz lub dietetyk. Planer liczy tylko kalorie i nie uwzgl\u0119dnia w\u0119glowodan\xF3w ani p\xF3r posi\u0142k\xF3w.",
@@ -9988,6 +9989,7 @@ var PL = {
 var EN = {
   disclaimerFull: "This is not medical advice. The kcal target is an approximate estimate from a formula and does not replace a consultation with a doctor or dietitian.",
   disclaimerShort: "This is not medical advice.",
+  estimateNote: "Nutrition values and portions are estimates: a suggested composition, calculated from the average values of the Ciqual table. Actual products may differ slightly.",
   healthFlags: {
     kidneyDisease: "Kidney disease: dietary recommendations are set by a doctor or dietitian. The planner counts calories only and does not account for protein, potassium, phosphorus or fluids.",
     diabetes: "Diabetes: dietary recommendations are set by a doctor or dietitian. The planner counts calories only and does not account for carbohydrates or meal timing.",
@@ -10091,6 +10093,7 @@ var EN = {
 var ES = {
   disclaimerFull: "Esto no es un consejo m\xE9dico. El objetivo de kcal es una estimaci\xF3n aproximada a partir de una f\xF3rmula y no sustituye la consulta con un m\xE9dico o dietista.",
   disclaimerShort: "Esto no es un consejo m\xE9dico.",
+  estimateNote: "Los valores nutricionales y las raciones son estimaciones: una composici\xF3n sugerida, calculada con los valores medios de la tabla Ciqual. Los productos concretos pueden variar ligeramente.",
   healthFlags: {
     kidneyDisease: "Enfermedad renal: las recomendaciones diet\xE9ticas las fija un m\xE9dico o dietista. El planificador solo cuenta calor\xEDas y no tiene en cuenta las prote\xEDnas, el potasio, el f\xF3sforo ni los l\xEDquidos.",
     diabetes: "Diabetes: las recomendaciones diet\xE9ticas las fija un m\xE9dico o dietista. El planificador solo cuenta calor\xEDas y no tiene en cuenta los hidratos de carbono ni los horarios de las comidas.",
@@ -10795,7 +10798,7 @@ function finalPlan(inputs, profile, table, nutrients, coreCommit) {
     foods: table,
     pantry: { items: [] }
   });
-  const notes = [t.disclaimerShort];
+  const notes = [t.disclaimerShort, t.estimateNote];
   if (profile.intolerances.length > 0) notes.push(t.intolerancesNote(profile.intolerances.join(", ")));
   if (profile.allergens.length > 0) notes.push(t.allergensNote(profile.allergens.map((a) => t.allergens[a]).join(", ")));
   if (profile.dietType !== "omnivore") notes.push(t.dietNote(t.diets[profile.dietType]));

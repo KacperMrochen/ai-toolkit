@@ -106,7 +106,7 @@ Food names in the profile are the canonical `name`s that `foods` returns, never 
 
 ```json
 {
-  "format": "planer-profil.v1",
+  "format": "meal-profile.v1",
   "language": "en",
   "sex": "female",
   "age": 34,

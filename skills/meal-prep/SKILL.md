@@ -1,11 +1,11 @@
 ---
 name: meal-prep
-description: Meal planner in the chat (the Planer posiłków app), in English, Polish or Spanish. It asks the app's onboarding questions, computes the daily kcal target, has Claude propose dishes as proportions, checks them with the app's own code (allergens, exclusions, diet, food names), computes the grams for the target with scripts, and delivers a PDF and a preview with the plan, the recipes and the shopping list. Use it whenever the user wants a meal plan, meal prep, a diet or a weekly menu, a jadłospis / plan posiłków, a plan de comidas / menú semanal, a shopping list for planned meals, or recipes fitted to a kcal target, or pastes a PLANER-PROFIL / attaches profil.json, even if they don't name the planner.
+description: Meal planner in the chat (the Meal Planner app), in English, Polish or Spanish. It asks the app's onboarding questions, computes the daily kcal target, has Claude propose dishes as proportions, checks them with the app's own code (allergens, exclusions, diet, food names), computes the grams for the target with scripts, and delivers a PDF and a preview with the plan, the recipes and the shopping list. Use it whenever the user wants a meal plan, meal prep, a diet or a weekly menu, a jadłospis / plan posiłków, a plan de comidas / menú semanal, a shopping list for planned meals, or recipes fitted to a kcal target, or pastes a MEAL-PROFILE (or older PLANER-PROFIL) block / attaches profile.json, even if they don't name the planner.
 ---
 
-# Meal prep (Planer posiłków)
+# Meal prep (Meal Planner)
 
-This skill is the Planer posiłków app run inside the conversation. It follows the same steps as the app. Every number and every safety check comes from the scripts, which contain the app's own code. You do what a model does well: ask, explain, choose dishes and write recipes. You never do the arithmetic, because a wrong kcal number or a missed allergen is exactly the mistake this product exists to prevent.
+This skill is the Meal Planner app run inside the conversation. It follows the same steps as the app. Every number and every safety check comes from the scripts, which contain the app's own code. You do what a model does well: ask, explain, choose dishes and write recipes. You never do the arithmetic, because a wrong kcal number or a missed allergen is exactly the mistake this product exists to prevent.
 
 Nothing is stored on our side: the profile goes back to the user as a file and a block, and they bring it to the next plan.
 
@@ -22,12 +22,12 @@ The skill works in **English (default), Polish or Spanish**. The chosen language
 The scripts live in this skill's `scripts/` folder. Run them with the sandbox's Node and Python, from any working folder. Work files (profile, answer, result) go in a work folder of your choice. The files for the user go to `/mnt/user-data/outputs/`, because the user can download from there.
 
 ```
-node scripts/planer.mjs foods --lang <en|pl|es> <name> [<name>...]   # table foods, any language
-node scripts/planer.mjs profile <profil.json>                        # checks the profile, computes the target
-node scripts/planer.mjs prompt <profil.json> --start YYYY-MM-DD --days N [--notes "..."]
-node scripts/planer.mjs check <profil.json> <plan.json> <recipes.json>
-node scripts/planer.mjs final <profil.json> <plan.json> <recipes.json> --out <wynik.json>
-python scripts/render.py <wynik.json> /mnt/user-data/outputs
+node scripts/meal-prep.mjs foods --lang <en|pl|es> <name> [<name>...]   # table foods, any language
+node scripts/meal-prep.mjs profile <profile.json>                        # checks the profile, computes the target
+node scripts/meal-prep.mjs prompt <profile.json> --start YYYY-MM-DD --days N [--notes "..."]
+node scripts/meal-prep.mjs check <profile.json> <plan.json> <recipes.json>
+node scripts/meal-prep.mjs final <profile.json> <plan.json> <recipes.json> --out <result.json>
+python scripts/render.py <result.json> /mnt/user-data/outputs
 ```
 
 Every command prints JSON. It exits with 0 when the result is fine, 1 when it reports problems for you or the user, and 2 on wrong usage. `foods` returns, for each query, `exact` (a canonical name or null) and `matches` with `name` (canonical) and `label` (for the user). The profile's `language` sets the language of `profile`, `final` and the PDF. Never invent a number the scripts did not print.
@@ -36,7 +36,7 @@ Every command prints JSON. It exits with 0 when the result is fine, 1 when it re
 
 ### 0. Language and start
 
-If the user pasted a `PLANER-PROFIL` block or attached `profil.json`, save it as `profil.json` and run `profile`. The profile carries its language. If it is ok, show the target briefly in that language and go to step 3. If not, ask only about the fields it reports.
+If the user pasted a `MEAL-PROFILE` block (or an older `PLANER-PROFIL` one) or attached `profile.json` (or an older `profil.json`), save it as `profile.json` and run `profile`. The profile carries its language. If it is ok, show the target briefly in that language and go to step 3. If not, ask only about the fields it reports.
 
 Otherwise, your first message offers the language in all three languages at once:
 
@@ -50,11 +50,11 @@ Read `references/onboarding.md` and ask its questions, one step per message, wit
 
 ### 2. Target (step 5 of the app)
 
-Write `profil.json` with `"language"` set (format in `references/onboarding.md`) and run `profile`. Present `target` as the reference describes. If the user enters their own target, add `ownTargetKcal` and run `profile` again.
+Write `profile.json` with `"language"` set (format in `references/onboarding.md`) and run `profile`. Present `target` as the reference describes. If the user enters their own target, add `ownTargetKcal` and run `profile` again.
 
 Then give the profile back, so the user can bring it next time:
-- copy `profil.json` to `/mnt/user-data/outputs/profil.json` for download;
-- print it in a code block headed `PLANER-PROFIL`;
+- copy `profile.json` to `/mnt/user-data/outputs/profile.json` for download;
+- print it in a code block headed `MEAL-PROFILE`;
 - say that in a Claude project they can put it in the project's instructions or files, and every chat in the project will see it.
 
 ### 3. New plan
@@ -79,7 +79,7 @@ Run `check`. If it reports issues, fix only the dishes concerned. The `repairPro
 
 ### 6. Portions and summary
 
-Run `final ... --out wynik.json`. It checks again, splits the day target equally across the day's meals, sets the grams of every dish, and builds the shopping list.
+Run `final ... --out result.json`. It checks again, splits the day target equally across the day's meals, sets the grams of every dish, and builds the shopping list.
 
 Show a summary, like the app's "Before we save" screen: the days with their kcal, the dishes with kcal per portion, the `warnings` and `errors` from the output, and the short disclaimer (`notes[0]`). The user accepts it or asks for changes. A change goes back to step 4 for the dishes concerned only.
 

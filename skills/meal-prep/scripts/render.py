@@ -1,6 +1,6 @@
-"""Renders the final plan (the JSON of `planer.mjs final`) as a PDF and an HTML preview.
+"""Renders the final plan (the JSON of `meal-prep.mjs final`) as a PDF and an HTML preview.
 
-Usage: python render.py <wynik.json> <output_dir>
+Usage: python render.py <result.json> <output_dir>
 Writes <stem>-<startDate>.pdf and .html to <output_dir> and prints their paths as JSON.
 Every number and every fixed text comes from the JSON, in the plan's language; this script
 computes and translates nothing.
@@ -148,7 +148,7 @@ ol{{padding-left:1.25rem}}input{{accent-color:var(--accent)}}
 
 def main():
     if len(sys.argv) != 3:
-        sys.exit("Usage: python render.py <wynik.json> <output_dir>")
+        sys.exit("Usage: python render.py <result.json> <output_dir>")
     with open(sys.argv[1], encoding="utf-8") as f:
         result = json.load(f)
     out = sys.argv[2]

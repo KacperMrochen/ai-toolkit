@@ -17226,7 +17226,8 @@ function lineToGrow(lines, ideal, foods) {
 }
 
 // src/profile.ts
-var PROFILE_FORMAT = "planer-profil.v1";
+var PROFILE_FORMAT = "meal-profile.v1";
+var LEGACY_PROFILE_FORMATS = ["planer-profil.v1"];
 var isObject = (v) => typeof v === "object" && v !== null && !Array.isArray(v);
 function readProfile(raw, table, langOverride) {
   const fallback = langOverride ?? DEFAULT_LANG;
@@ -17237,7 +17238,7 @@ function readProfile(raw, table, langOverride) {
   const t = texts(lang);
   const label = (field) => t.field[field] ?? field;
   if (rawLang !== void 0 && !isLang(rawLang)) issues.push(t.issue.language);
-  if (raw["format"] !== PROFILE_FORMAT) issues.push(t.issue.format(PROFILE_FORMAT));
+  if (raw["format"] !== PROFILE_FORMAT && !LEGACY_PROFILE_FORMATS.includes(raw["format"])) issues.push(t.issue.format(PROFILE_FORMAT));
   const stringList = (value, field) => {
     if (value === void 0) return [];
     if (!Array.isArray(value) || value.some((v) => typeof v !== "string")) {
@@ -17510,11 +17511,11 @@ function finalPlan(inputs, profile, table, coreCommit) {
 
 // src/cli.ts
 var USAGE = `Usage:
-  node planer.mjs foods [--lang en|pl|es] <name> [<name>...]
-  node planer.mjs profile <profil.json> [--lang en|pl|es]
-  node planer.mjs prompt <profil.json> --start YYYY-MM-DD --days N [--notes "..."]
-  node planer.mjs check <profil.json> <plan.json> <recipes.json>
-  node planer.mjs final <profil.json> <plan.json> <recipes.json> --out <wynik.json>`;
+  node meal-prep.mjs foods [--lang en|pl|es] <name> [<name>...]
+  node meal-prep.mjs profile <profile.json> [--lang en|pl|es]
+  node meal-prep.mjs prompt <profile.json> --start YYYY-MM-DD --days N [--notes "..."]
+  node meal-prep.mjs check <profile.json> <plan.json> <recipes.json>
+  node meal-prep.mjs final <profile.json> <plan.json> <recipes.json> --out <result.json>`;
 var UsageError = class extends Error {
 };
 function print(value) {
@@ -17595,7 +17596,7 @@ function run2(argv) {
     }
     case "final": {
       const out = option(args, "--out");
-      if (out === void 0) throw new UsageError("Missing --out <wynik.json>.");
+      if (out === void 0) throw new UsageError("Missing --out <result.json>.");
       const profile = profileOf(args.shift());
       if (typeof profile === "number") return profile;
       const result = finalPlan(answerInputs(args), profile, table, "773582a");

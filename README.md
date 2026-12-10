@@ -22,17 +22,6 @@ The steps below use `<skill>` for the skill's folder name, for example `meal-pre
 git clone https://github.com/KacperMrochen/ai-toolkit
 ```
 
-To build a ZIP yourself, put the skill folder at its root (`<skill>/SKILL.md`). A ZIP with only the files, or of the whole repo, is rejected:
-
-```bash
-cd ai-toolkit/skills && zip -r <skill>.zip <skill>
-```
-
-```powershell
-# Windows (PowerShell)
-cd ai-toolkit\skills; Compress-Archive -Path <skill> -DestinationPath <skill>.zip
-```
-
 ### Claude (claude.ai, desktop app)
 
 1. Turn on code execution: **Settings → Capabilities → Code execution and file creation**. Skills need it.

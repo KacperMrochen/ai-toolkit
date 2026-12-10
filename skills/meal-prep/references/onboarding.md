@@ -96,6 +96,7 @@ Write the profile file and run `profile`. Show:
 - `target.label` and the target as one large number;
 - `target.derivation` (how it was calculated);
 - every line of `target.notices`, and with them `target.action`;
+- the macros: when `target.macros.enabled`, its `label` with protein, carbohydrates and fat in grams, then `derivation` and `limits` as printed; otherwise its `note`, as printed;
 - `target.disclaimer`.
 
 Offer to adjust: the user may enter their own target (500–6000 kcal) instead of the formula, or go back to the formula by removing it.

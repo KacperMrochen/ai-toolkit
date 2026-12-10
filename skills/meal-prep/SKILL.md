@@ -1,6 +1,6 @@
 ---
 name: meal-prep
-description: Meal planner in the chat (the Meal Planner app), in English, Polish or Spanish. It asks the app's onboarding questions, computes the daily kcal target, has Claude propose dishes as proportions, checks them with the app's own code (allergens, exclusions, diet, food names), computes the grams for the target with scripts, and delivers a PDF and a preview with the plan, the recipes and the shopping list. Use it whenever the user wants a meal plan, meal prep, a diet or a weekly menu, a jadłospis / plan posiłków, a plan de comidas / menú semanal, a shopping list for planned meals, or recipes fitted to a kcal target, or pastes a MEAL-PROFILE (or older PLANER-PROFIL) block / attaches profile.json, even if they don't name the planner.
+description: Meal planner in the chat (the Meal Planner app), in English, Polish or Spanish. It asks the app's onboarding questions, computes the daily kcal target and the macro targets (protein, carbohydrates, fat), has Claude propose dishes as proportions, checks them with the app's own code (allergens, exclusions, diet, food names), computes the grams for the targets with scripts, and delivers a PDF and a preview with the plan, the recipes, the nutrition values and the shopping list. Use it whenever the user wants a meal plan, meal prep, a diet or a weekly menu, a jadłospis / plan posiłków, a plan de comidas / menú semanal, a shopping list for planned meals, or recipes fitted to a kcal or macro target, or pastes a MEAL-PROFILE (or older PLANER-PROFIL) block / attaches profile.json, even if they don't name the planner.
 ---
 
 # Meal prep (Meal Planner)
@@ -30,7 +30,7 @@ node scripts/meal-prep.mjs final <profile.json> <plan.json> <recipes.json> --out
 python scripts/render.py <result.json> /mnt/user-data/outputs
 ```
 
-Every command prints JSON. It exits with 0 when the result is fine, 1 when it reports problems for you or the user, and 2 on wrong usage. `foods` returns, for each query, `exact` (a canonical name or null) and `matches` with `name` (canonical) and `label` (for the user). The profile's `language` sets the language of `profile`, `final` and the PDF. Never invent a number the scripts did not print.
+Every command prints JSON. It exits with 0 when the result is fine, 1 when it reports problems for you or the user, and 2 on wrong usage. `foods` returns, for each query, `exact` (a canonical name or null) and `matches` with `name` (canonical) and `label` (for the user). The profile's `language` sets the language of `profile`, `final` and the PDF. Never invent a number the scripts did not print. The food table and the nutrient values are readable in the skill's `data/` folder (sources in `data/ATTRIBUTION.md`); the scripts read them, you never compute from them.
 
 ## Flow
 
@@ -50,7 +50,7 @@ Read `references/onboarding.md` and ask its questions, one step per message, wit
 
 ### 2. Target (step 5 of the app)
 
-Write `profile.json` with `"language"` set (format in `references/onboarding.md`) and run `profile`. Present `target` as the reference describes. If the user enters their own target, add `ownTargetKcal` and run `profile` again.
+Write `profile.json` with `"language"` set (format in `references/onboarding.md`) and run `profile`. Present `target` as the reference describes, including `target.macros`. If the user enters their own target, add `ownTargetKcal` and run `profile` again.
 
 Then give the profile back, so the user can bring it next time:
 - copy `profile.json` to `/mnt/user-data/outputs/profile.json` for download;
@@ -68,7 +68,8 @@ Run `prompt`. It prints the app's own prompt for this profile, in Polish: the ta
 What differs from the app:
 - **Language.** Talk to the user in the chosen language, whatever the prompt says. Write dish `name`s and `steps` in the chosen language too.
 - **Ingredient names.** You cannot see the food table. Before you write ingredients, look them all up in one `foods --lang <lang>` call, and write the canonical `name` (the `exact` one or one of `matches`), never a label.
-- **Grams are proportions.** Write grams for one realistic portion. The script rescales every dish to the meal's share of the day, so only the ratios between ingredients matter.
+- **Grams are proportions, of raw weights.** Write grams for one realistic portion. The script rescales every dish to the meal's share of the day, so the ratios between ingredients matter most. Every amount is the raw weight of the food as the table names it: grains, rice, pasta and dry pulses weighed dry, meat and fish raw. If the dish uses canned or cooked pulses, pick that table food (e.g. `ciecierzyca z puszki`). Write steps that say what to weigh before cooking.
+- **Macros.** The end of the prompt (in English) gives the day's protein, carbohydrates and fat. The script may move each ingredient by up to ±50% toward them, so build each dish close to the target shares: a clear protein source in every meal, vegetables or wholegrains for fibre.
 - **Showing the dishes.** First show the dish list per day as the prompt asks, then wait for the user's acceptance or changes. Do not show the JSON to the user.
 
 After acceptance, save the two parts as `plan.json` and `recipes.json`.
@@ -77,11 +78,15 @@ After acceptance, save the two parts as `plan.json` and `recipes.json`.
 
 Run `check`. If it reports issues, fix only the dishes concerned. The `repairPrompt` lists them, with the nearest table names for unknown ones. Then run `check` again. Tell the user in one sentence, in their language, what was changed and why, for example "I swapped peanuts for pumpkin seeds: an allergen in your profile." If the same dish fails twice, propose a different dish to the user rather than looping.
 
+When `check` is ok, read `macros`: each dish's share of energy from protein, carbohydrates and fat in your proportions, against `macros.target`. For a dish in `macros.lowProtein`, raise its protein source (or add one) and run `check` again. Do this silently, once; it is fine-tuning, not a problem to report.
+
 ### 6. Portions and summary
 
 Run `final ... --out result.json`. It checks again, splits the day target equally across the day's meals, sets the grams of every dish, and builds the shopping list.
 
-Show a summary, like the app's "Before we save" screen: the days with their kcal, the dishes with kcal per portion, the `warnings` and `errors` from the output, and the short disclaimer (`notes[0]`). The user accepts it or asks for changes. A change goes back to step 4 for the dishes concerned only.
+Show a summary, like the app's "Before we save" screen: the days with their kcal and nutrition line, the dishes with kcal per portion, the `average` table (average day against the targets), the `warnings` and `errors` from the output, and the short disclaimer (`notes[0]`).
+
+Macro `warnings` (protein below target, too much salt, little fibre…) never block. If protein is low on most days, offer to strengthen the dishes concerned (back to step 4); otherwise show them and let the user decide. The user accepts it or asks for changes. A change goes back to step 4 for the dishes concerned only.
 
 `errors` (a dish without energy, a day below the floor) block the result. Fix the dish, or explain to the user why it cannot be fixed.
 
@@ -99,4 +104,4 @@ Run `render.py`. It writes the PDF and the HTML preview to the outputs folder, n
 
 ## What this skill does not do (yet)
 
-There is no recipe library across plans, no swapping one meal in a finished plan (make a new plan instead), no macros (kcal only), and no prices. If the user asks for these, say so briefly and offer what is possible.
+There is no recipe library across plans, no swapping one meal in a finished plan (make a new plan instead), no prices, and no macro targets you set yourself: they come from the scripts, and they are off with any health flag. If the user asks for these, say so briefly and offer what is possible.

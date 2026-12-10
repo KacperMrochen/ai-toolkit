@@ -78,12 +78,19 @@ def pdf(result, path):
     for note in result["warnings"] + result["errors"]:
         story.append(Paragraph(f"<b>{esc(L['note'])}:</b> {esc(note)}", s["body"]))
 
+    story.append(Paragraph(esc(L["nutrition"]), s["h2"]))
+    rows = [["", L["average"], L["target"]]] + [list(r) for r in result["nutrition"]["rows"]]
+    nut = table(rows, [70 * mm, 40 * mm, 40 * mm])
+    nut.setStyle(TableStyle([("ALIGN", (1, 0), (-1, -1), "RIGHT")]))
+    story += [nut, Spacer(1, 4 * mm)]
+
     story.append(Paragraph(esc(L["planByDay"]), s["h2"]))
     for day in result["days"]:
         rows = [[cap(m["slotLabel"]), Paragraph(esc(m["name"]), s["body"]), f"{m['kcal']} kcal"] for m in day["meals"]]
         rows.append(["", Paragraph(f"<b>{esc(L['total'])}</b>", s["body"]), f"{day['kcal']} kcal"])
         story.append(KeepTogether([Paragraph(esc(cap(day["label"])), s["h3"]),
-                                   table(rows, [38 * mm, 105 * mm, 27 * mm], header=False), Spacer(1, 4 * mm)]))
+                                   table(rows, [38 * mm, 105 * mm, 27 * mm], header=False),
+                                   Paragraph(esc(day["nutritionLine"]), s["muted"]), Spacer(1, 4 * mm)]))
 
     story += [PageBreak(), Paragraph(esc(L["recipes"]), s["h2"]), Paragraph(esc(L["gramsNote"]), s["muted"]), Spacer(1, 3 * mm)]
     for r in result["recipes"]:
@@ -91,6 +98,7 @@ def pdf(result, path):
         steps = [Paragraph(f"{n}. {esc(text)}", s["body"]) for n, text in enumerate(r["steps"], 1)]
         story.append(KeepTogether([
             Paragraph(esc(r["name"]), s["h3"]), Paragraph(esc(r["meta"]), s["muted"]),
+            Paragraph(esc(f"{r['nutritionLine']} ({L['perPortion']})"), s["muted"]),
             Spacer(1, 2 * mm), table(rows, [120 * mm, 30 * mm]), Spacer(1, 2 * mm), *steps, Spacer(1, 6 * mm),
         ]))
 
@@ -111,13 +119,17 @@ def pdf(result, path):
 
 def preview(result, path):
     L = result["labels"]
+    nutrition = (f"<table class=nut><tr><th></th><th>{esc(L['average'])}</th><th>{esc(L['target'])}</th></tr>"
+                 + "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td>{esc(c)}</td></tr>" for a, b, c in result["nutrition"]["rows"])
+                 + "</table>")
     days = "".join(
         f"<section class=day><h3>{esc(cap(d['label']))}<span>{d['kcal']} kcal</span></h3><ul>"
         + "".join(f"<li><span class=slot>{esc(m['slotLabel'])}</span>{esc(m['name'])}<span class=kcal>{m['kcal']} kcal</span></li>" for m in d["meals"])
-        + "</ul></section>"
+        + f"</ul><p class=sub>{esc(d['nutritionLine'])}</p></section>"
         for d in result["days"])
     recipes = "".join(
-        f"<details><summary>{esc(r['name'])}<span>{r['kcal']} kcal · {r['timeMin']} min</span></summary><table>"
+        f"<details><summary>{esc(r['name'])}<span>{r['kcal']} kcal · {r['timeMin']} min</span></summary>"
+        + f"<p class=sub>{esc(r['nutritionLine'])} ({esc(L['perPortion'])})</p><table>"
         + "".join(f"<tr><td>{esc(i['label'])}</td><td>{i['grams']} g</td></tr>" for i in r["ingredients"])
         + "</table><ol>" + "".join(f"<li>{esc(t)}</li>" for t in r["steps"]) + "</ol></details>"
         for r in result["recipes"])
@@ -137,10 +149,10 @@ ul{{list-style:none;margin:0;padding:0}}li{{display:flex;gap:.75rem;padding:.35r
 .slot{{color:var(--muted);min-width:8.5rem}}.kcal,li>span:last-child{{margin-left:auto;white-space:nowrap}}
 details{{border-bottom:1px solid var(--line);padding:.25rem 0}}summary{{cursor:pointer;font-weight:600}}
 table{{border-collapse:collapse;margin:.5rem 0}}td{{padding:.15rem 1.5rem .15rem 0}}td:last-child{{text-align:right;font-variant-numeric:tabular-nums}}
-ol{{padding-left:1.25rem}}input{{accent-color:var(--accent)}}
+ol{{padding-left:1.25rem}}.nut td,.nut th{{padding:.2rem 1.25rem .2rem 0;text-align:right;font-variant-numeric:tabular-nums}}.nut td:first-child{{text-align:left}}.nut th{{color:var(--muted);font-weight:600}}input{{accent-color:var(--accent)}}
 </style></head><body><main>
 <h1>{esc(L['title'])}</h1><p class=sub>{esc(result['subtitle'])}</p>
-{alerts}<h2>{esc(L['planByDay'])}</h2>{days}<h2>{esc(L['recipes'])}</h2><p class=sub>{esc(L['gramsShort'])}</p>{recipes}
+{alerts}<h2>{esc(L['nutrition'])}</h2>{nutrition}<h2>{esc(L['planByDay'])}</h2>{days}<h2>{esc(L['recipes'])}</h2><p class=sub>{esc(L['gramsShort'])}</p>{recipes}
 <h2>{esc(L['shopping'])}</h2><ul>{shopping}</ul>{notes}</main></body></html>"""
     with open(path, "w", encoding="utf-8") as f:
         f.write(page)

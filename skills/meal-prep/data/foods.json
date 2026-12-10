@@ -1,0 +1,7120 @@
+{
+  "foodTableVersion": "2026.11",
+  "foods": [
+    {
+      "name": "ananas",
+      "nameSource": "Ananas, chair sans peau, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13002"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 51.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "arbuz",
+      "nameSource": "Pastèque, chair sans peau, sans pépins, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13036"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 35.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "awokado",
+      "nameSource": "Avocat, chair sans peau, sans noyau, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13004"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 203
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bakłażan",
+      "aliases": [
+        "oberżyna"
+      ],
+      "nameSource": "Aubergine, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20053"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 22.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "banan",
+      "aliases": [
+        "banany"
+      ],
+      "nameSource": "Banane, chair sans peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13005"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 87.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "batat",
+      "aliases": [
+        "słodki ziemniak",
+        "bataty"
+      ],
+      "nameSource": "Patate douce, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "4101"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 81.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bazylia suszona",
+      "nameSource": "Basilic, séché",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11032"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 244
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bazylia świeża",
+      "aliases": [
+        "bazylia"
+      ],
+      "nameSource": "Basilic, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11033"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 35.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "białko jaja",
+      "aliases": [
+        "białka"
+      ],
+      "nameSource": "Oeuf, blanc (blanc d'oeuf), cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "22001"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 48.1
+      },
+      "allergens": [
+        "eggs"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "boczek surowy",
+      "nameSource": "Porc, poitrine crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28002"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 253
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "boczniaki",
+      "aliases": [
+        "boczniak"
+      ],
+      "nameSource": "Champignon, pleurote, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20114"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 26.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "borowiki",
+      "aliases": [
+        "prawdziwki",
+        "borowik"
+      ],
+      "nameSource": "Champignon, cèpe, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20160"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 28.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "borówki",
+      "aliases": [
+        "jagody",
+        "borówka amerykańska"
+      ],
+      "nameSource": "Myrtille, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13028"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 57.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "brie",
+      "nameSource": "Brie, sans précision",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12020"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 345
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "brokuł",
+      "aliases": [
+        "brokuły"
+      ],
+      "nameSource": "Brocoli, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20057"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 31.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "brukselka",
+      "nameSource": "Chou de Bruxelles, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20058"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 43.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "brzoskwinia",
+      "aliases": [
+        "brzoskwinie"
+      ],
+      "nameSource": "Pêche, chair et peau, sans noyau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13043"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 37.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bulgur",
+      "nameSource": "Boulgour de blé, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9690"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 347
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "burak",
+      "aliases": [
+        "buraki"
+      ],
+      "nameSource": "Betterave rouge, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20091"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 40.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bułka do burgera",
+      "nameSource": "Pain pour burger ou hot dog (bun), préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7259"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 283
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs",
+        "soybeans",
+        "milk",
+        "sesame",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bułka tarta",
+      "nameSource": "Chapelure",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7500"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 365
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "bób",
+      "nameSource": "Fève à écosser, fraîche, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20517"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 61.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "camembert",
+      "nameSource": "Camembert au lait pasteurisé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12007"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 275
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cebula",
+      "aliases": [
+        "cebule",
+        "cebula biała"
+      ],
+      "nameSource": "Oignon, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20034"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 39
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cebula czerwona",
+      "nameSource": "Oignon rouge, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20238"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 35
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cheddar",
+      "nameSource": "Cheddar",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12726"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 399
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chleb na zakwasie",
+      "nameSource": "Pain au levain",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7002"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 261
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chleb pełnoziarnisty",
+      "nameSource": "Pain complet ou intégral (à la farine T150)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7110"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 234
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chleb pszenny",
+      "aliases": [
+        "chleb",
+        "chleb biały",
+        "bagietka"
+      ],
+      "nameSource": "Pain blanc (par ex. : baguette, boule…)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7001"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 287
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chleb tostowy",
+      "nameSource": "Pain de mie blanc, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7200"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 279
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs",
+        "soybeans",
+        "milk",
+        "sesame",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chleb żytni",
+      "nameSource": "Pain complet au seigle, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7106"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 213
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "chrzan",
+      "nameSource": "Raifort, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11016"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 73.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ciasto filo",
+      "nameSource": "Pâte phyllo ou pâte filo, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "23445"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 289
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ciasto francuskie",
+      "nameSource": "Pâte feuilletée, pur beurre, préemballée, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "23424"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 370
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ciasto na pizzę",
+      "nameSource": "Pâte à pizza, préemballée, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "37001"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 240
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ciecierzyca sucha",
+      "aliases": [
+        "cieciorka"
+      ],
+      "nameSource": "Pois chiche, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20516"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 350
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ciecierzyca z puszki",
+      "aliases": [
+        "ciecierzyca"
+      ],
+      "nameSource": "Pois chiche, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20532"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 122
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cielęcina",
+      "nameSource": "Veau, escalope crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "6521"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 114
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "cukier",
+      "aliases": [
+        "cukier biały"
+      ],
+      "nameSource": "Sucre blanc",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31016"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 399
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cukier brązowy",
+      "nameSource": "Sucre roux",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31017"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 393
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cukier waniliowy",
+      "nameSource": "Sucre vanillé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31044"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 397
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cukinia",
+      "nameSource": "Courgette, chair et peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20020"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 16.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "curry",
+      "aliases": [
+        "przyprawa curry"
+      ],
+      "nameSource": "Curry, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11005"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 301
+      },
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cynamon",
+      "nameSource": "Cannelle, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11025"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 243
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "cytryna",
+      "aliases": [
+        "cytryny"
+      ],
+      "nameSource": "Citron, chair sans peau, sans pépins, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13009"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 24.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czarna porzeczka",
+      "aliases": [
+        "porzeczki"
+      ],
+      "nameSource": "Cassis, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13007"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 70.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czekolada gorzka",
+      "nameSource": "Chocolat noir 70 % de cacao environ, de dégustation, tablette",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31074"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 591
+      },
+      "allergens": [
+        "soybeans",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czekolada mleczna",
+      "nameSource": "Chocolat au lait, tablette",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31004"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 550
+      },
+      "allergens": [
+        "soybeans",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czereśnie",
+      "aliases": [
+        "czereśnia"
+      ],
+      "nameSource": "Ceriser, chair et peau, sans noyau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13008"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 53.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czerwona porzeczka",
+      "nameSource": "Groseille, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13019"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 67.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czosnek",
+      "nameSource": "Ail, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11000"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 109
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "czosnek granulowany",
+      "aliases": [
+        "czosnek w proszku"
+      ],
+      "nameSource": "Ail séché, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11023"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 346
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "daktyle suszone",
+      "aliases": [
+        "daktyle"
+      ],
+      "nameSource": "Datte, chair et peau, sans noyau, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13011"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 287
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "dorsz",
+      "nameSource": "Cabillaud, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26043"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 77.4
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "drożdże suszone",
+      "nameSource": "Levure de boulanger déshydratée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11045"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 341
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "drożdże świeże",
+      "aliases": [
+        "drożdże"
+      ],
+      "nameSource": "Levure de boulanger fraîche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11010"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 115
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "dynia",
+      "nameSource": "Potiron, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20044"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 20.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "dynia piżmowa",
+      "aliases": [
+        "dynia butternut"
+      ],
+      "nameSource": "Courge butternut (doubeurre), chair sans peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20138"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 30.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "dziki ryż",
+      "nameSource": "Riz sauvage, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9108"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 344
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "dżem truskawkowy",
+      "aliases": [
+        "dżem"
+      ],
+      "nameSource": "Confiture de fraise (extra ou classique)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31024"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 248
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "edam",
+      "nameSource": "Edam",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12729"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 320
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasola biała sucha",
+      "nameSource": "Haricot blanc, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20501"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 307
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasola biała z puszki",
+      "aliases": [
+        "fasola biała"
+      ],
+      "nameSource": "Haricot blanc, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20511"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 85.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasola czerwona sucha",
+      "nameSource": "Haricot rouge, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20525"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 314
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasola czerwona z puszki",
+      "aliases": [
+        "fasola czerwona"
+      ],
+      "nameSource": "Haricot rouge, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20524"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 108
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasolka szparagowa",
+      "nameSource": "Haricot vert, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20061"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 31.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "fasolka szparagowa żółta",
+      "nameSource": "Haricot beurre, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20195"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 37.6
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "feta",
+      "nameSource": "Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12066"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 284
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "figa",
+      "aliases": [
+        "figi"
+      ],
+      "nameSource": "Figue, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13012"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 67.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "figi suszone",
+      "nameSource": "Figue, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13013"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 261
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "gałka muszkatołowa",
+      "nameSource": "Noix de muscade",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11048"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 506
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "gnocchi",
+      "nameSource": "Gnocchi à la pomme de terre, à cuire",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26264"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 176
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "gorgonzola",
+      "nameSource": "Gorgonzola",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12524"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 318
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "gouda",
+      "aliases": [
+        "ser żółty"
+      ],
+      "nameSource": "Gouda",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12736"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 369
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "goździki",
+      "nameSource": "Clou de girofle",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11052"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 335
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "grana padano",
+      "nameSource": "Grana Padano",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12123"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 399
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "granat",
+      "nameSource": "Grenade, chair sans peau, avec pépins, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13018"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 81
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "grejpfrut",
+      "nameSource": "Pomelo (dit Pamplemousse), chair sans peau, sans pépins, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13040"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 33.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "groch łuskany",
+      "aliases": [
+        "groch"
+      ],
+      "nameSource": "Pois cassé, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20515"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 347
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "groszek mrożony",
+      "nameSource": "Petits pois, surgelés, crus",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20084"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 77.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "groszek z puszki",
+      "nameSource": "Petits pois, appertisés, égouttés",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20036"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 92.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "groszek zielony",
+      "aliases": [
+        "groszek"
+      ],
+      "nameSource": "Petits pois, crus",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20072"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 81.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "gruszka",
+      "aliases": [
+        "gruszki"
+      ],
+      "nameSource": "Poire, chair et peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13037"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 56.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "grzyby",
+      "aliases": [
+        "grzyb"
+      ],
+      "nameSource": "Champignon, tout type, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20010"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 24.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "hummus",
+      "aliases": [
+        "humus"
+      ],
+      "nameSource": "Houmous, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "25621"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 258
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "imbir mielony",
+      "nameSource": "Gingembre, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11006"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 335
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "imbir świeży",
+      "aliases": [
+        "imbir"
+      ],
+      "nameSource": "Gingembre, racine fraîche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11074"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 33.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jabłko",
+      "aliases": [
+        "jabłka"
+      ],
+      "nameSource": "Pomme, chair et peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13039"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 54
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jagnięcina",
+      "aliases": [
+        "udziec jagnięcy"
+      ],
+      "nameSource": "Agneau, gigot cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "21502"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 128
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "jajka",
+      "aliases": [
+        "jajko",
+        "jaja"
+      ],
+      "nameSource": "Oeuf cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "22000"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 140
+      },
+      "allergens": [
+        "eggs"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jarmuż",
+      "nameSource": "Chou kale, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20346"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 34.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jeżyny",
+      "nameSource": "Mûre (de ronce), crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13029"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 46
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jogurt grecki",
+      "nameSource": "Yaourt à la grecque nature",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19860"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 103
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "jogurt naturalny",
+      "aliases": [
+        "jogurt"
+      ],
+      "nameSource": "Yaourt ou lait fermenté, nature",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19593"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 50.1
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kakao",
+      "nameSource": "Cacao, sans sucres ajoutés, poudre soluble",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18100"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 387
+      },
+      "allergens": [
+        "soybeans",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kalafior",
+      "nameSource": "Chou-fleur, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20016"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 24.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kalmary",
+      "aliases": [
+        "kałamarnica"
+      ],
+      "nameSource": "Calmar ou calamar ou encornet, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "10001"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 77
+      },
+      "allergens": [
+        "crustaceans",
+        "molluscs"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kapusta biała",
+      "aliases": [
+        "kapusta"
+      ],
+      "nameSource": "Chou blanc, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20116"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 35.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kapusta czerwona",
+      "nameSource": "Chou rouge, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20014"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 26.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kapusta pekińska",
+      "nameSource": "Chou chinois pé-tsaï, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20167"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 16.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "karczoch",
+      "nameSource": "Artichaut, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20052"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 45.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "karkówka",
+      "nameSource": "Porc, échine crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28302"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 238
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "kasza gryczana",
+      "aliases": [
+        "gryka"
+      ],
+      "nameSource": "Sarrasin complet, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9380"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 362
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kasza jaglana",
+      "aliases": [
+        "jagła",
+        "proso"
+      ],
+      "nameSource": "Mil complet, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9330"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 360
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kasza kukurydziana",
+      "aliases": [
+        "polenta"
+      ],
+      "nameSource": "Polenta ou semoule de maïs, précuite, à cuire",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9614"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 350
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kasza manna",
+      "nameSource": "Semoule de blé dur, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9610"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 350
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kasza pęczak",
+      "aliases": [
+        "pęczak"
+      ],
+      "nameSource": "Orge perlée, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9321"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 346
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kasztany jadalne",
+      "aliases": [
+        "kasztany"
+      ],
+      "nameSource": "Châtaigne, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15024"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 189
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kefir",
+      "nameSource": "Kéfir de lait",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19865"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 61.1
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ketchup",
+      "nameSource": "Ketchup, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11008"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 108
+      },
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kiełbasa",
+      "nameSource": "Saucisse (aliment moyen)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "30780"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 286
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "kiwi",
+      "nameSource": "Kiwi, chair sans peau, avec pépins, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13021"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 60.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kminek",
+      "nameSource": "Carvi, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11064"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 334
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kolendra ziarna",
+      "nameSource": "Coriandre, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11026"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 345
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kolendra świeża",
+      "aliases": [
+        "kolendra"
+      ],
+      "nameSource": "Coriandre, fraiche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11094"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 22.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "komosa ryżowa",
+      "aliases": [
+        "quinoa"
+      ],
+      "nameSource": "Quinoa, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9340"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 358
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "koncentrat pomidorowy",
+      "aliases": [
+        "przecier pomidorowy"
+      ],
+      "nameSource": "Tomate, concentré, appertisé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20068"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 99.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "koper włoski",
+      "aliases": [
+        "fenkuł"
+      ],
+      "nameSource": "Fenouil, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20028"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 18.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "koperek",
+      "aliases": [
+        "koper"
+      ],
+      "nameSource": "Aneth, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11093"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 48.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "korniszony",
+      "aliases": [
+        "ogórki konserwowe"
+      ],
+      "nameSource": "Cornichon, au vinaigre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11004"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 16
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "krewetki",
+      "aliases": [
+        "krewetka"
+      ],
+      "nameSource": "Crevette, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "10021"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 99
+      },
+      "allergens": [
+        "crustaceans",
+        "molluscs"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kukurydza z puszki",
+      "aliases": [
+        "kukurydza"
+      ],
+      "nameSource": "Maïs doux, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20066"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 105
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kumin",
+      "aliases": [
+        "kmin rzymski"
+      ],
+      "nameSource": "Cumin, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11042"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 427
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kurczak",
+      "nameSource": "Poulet, viande et peau crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36016"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 173
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "kurki",
+      "aliases": [
+        "kurka"
+      ],
+      "nameSource": "Champignon, chanterelle ou girolle, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20103"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 24.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kurkuma",
+      "nameSource": "Curcuma, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11089"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 291
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "kuskus",
+      "nameSource": "Graine de couscous (semoule de blé dur précuite), à cuire",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9681"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 366
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "limonka",
+      "aliases": [
+        "limonki"
+      ],
+      "nameSource": "Citron vert ou lime, chair sans peau, sans pépins, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13067"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 39.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "liść laurowy",
+      "nameSource": "Laurier, feuille",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11053"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 353
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "majeranek",
+      "nameSource": "Marjolaine, séchée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11034"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 276
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "majonez",
+      "nameSource": "Mayonnaise (70% MG min.), préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11054"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 692
+      },
+      "allergens": [
+        "eggs",
+        "mustard"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mak",
+      "nameSource": "Pavot, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11061"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 534
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makaron",
+      "aliases": [
+        "makaron pszenny"
+      ],
+      "nameSource": "Pâtes sèches, standard, crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9810"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 364
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makaron bezglutenowy",
+      "nameSource": "Pâtes sèches, sans gluten, crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9874"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 358
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makaron jajeczny",
+      "nameSource": "Pâtes sèches, aux oeufs, crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9821"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 381
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "eggs"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makaron pełnoziarnisty",
+      "nameSource": "Pâtes sèches, au blé complet, crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9870"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 353
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makaron ryżowy",
+      "nameSource": "Vermicelles de riz sèches, crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9900"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 365
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makrela",
+      "nameSource": "Maquereau, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26051"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 198
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "makrela wędzona",
+      "nameSource": "Maquereau, fumé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26087"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 289
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "maliny",
+      "aliases": [
+        "malina"
+      ],
+      "nameSource": "Framboise, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13015"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 47.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mandarynka",
+      "aliases": [
+        "mandarynki",
+        "klementynka"
+      ],
+      "nameSource": "Clémentine ou mandarine, chair sans peau, sans pépins, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13024"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 45.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mango",
+      "nameSource": "Mangue, chair sans peau, sans noyau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13025"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 71.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "marchew",
+      "aliases": [
+        "marchewka"
+      ],
+      "nameSource": "Carotte, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20009"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 30.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "margaryna",
+      "nameSource": "Matière grasse tartinable, sans précision sur la teneur en matière grasse, doux, standard (aliment moyen)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "16601"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 557
+      },
+      "allergens": [
+        "soybeans",
+        "milk"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mascarpone",
+      "nameSource": "Mascarpone",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19584"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 369
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "masło",
+      "nameSource": "Beurre à 80% MG minimum, doux",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "16400"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 753
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "masło klarowane",
+      "aliases": [
+        "ghee"
+      ],
+      "nameSource": "Huile de beurre ou beurre concentré",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "16401"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 900
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "masło orzechowe",
+      "nameSource": "Beurre de cacahuète ou pâte d'arachide",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15202"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 643
+      },
+      "allergens": [
+        "peanuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "małże",
+      "nameSource": "Moule commune, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "10014"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 71.8
+      },
+      "allergens": [
+        "crustaceans",
+        "molluscs"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "maślanka",
+      "nameSource": "Lait fermenté à boire ou lait ribot, nature, maigre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19801"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 36.2
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "melon",
+      "nameSource": "Melon cantaloup (par ex.: Charentais), chair sans peau, sans pépins, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13026"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 59.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mieszanka warzyw mrożonych",
+      "aliases": [
+        "warzywa mrożone"
+      ],
+      "nameSource": "Légumes, mélange surgelé, crus",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20101"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 65.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "migdały",
+      "aliases": [
+        "migdał"
+      ],
+      "nameSource": "Amande, avec peau, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15000"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 615
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mintaj",
+      "nameSource": "Lieu ou colin d'Alaska, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26006"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 72.6
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "miso",
+      "nameSource": "Miso",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20916"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 188
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "miód",
+      "nameSource": "Miel",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31008"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 331
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mięta świeża",
+      "aliases": [
+        "mięta"
+      ],
+      "nameSource": "Menthe, fraîche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11027"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 57.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mleko kokosowe",
+      "nameSource": "Lait de coco",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18041"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 199
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mleko kozie",
+      "nameSource": "Lait de chèvre, entier, UHT",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19200"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 64.6
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mleko odtłuszczone",
+      "aliases": [
+        "mleko 0.5%"
+      ],
+      "nameSource": "Lait écrémé, UHT",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19050"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 34.4
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mleko pełne",
+      "aliases": [
+        "mleko 3.2%"
+      ],
+      "nameSource": "Lait entier, UHT",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19023"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 64.6
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mleko półtłuste",
+      "aliases": [
+        "mleko",
+        "mleko 2%"
+      ],
+      "nameSource": "Lait demi-écrémé, UHT",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19041"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 47.7
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "morela",
+      "aliases": [
+        "morele"
+      ],
+      "nameSource": "Abricot, dénoyauté, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13000"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 44.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "morele suszone",
+      "nameSource": "Abricot, dénoyauté, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13001"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 239
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "morszczuk",
+      "nameSource": "Merlu, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26044"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 82.6
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mozzarella",
+      "nameSource": "Mozzarella au lait de vache",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19590"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 227
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "musli",
+      "aliases": [
+        "muesli"
+      ],
+      "nameSource": "Muesli (aliment moyen)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "32004"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 433
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "peanuts",
+        "soybeans",
+        "milk",
+        "treeNuts",
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "musztarda",
+      "nameSource": "Moutarde",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11013"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 151
+      },
+      "allergens": [
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "musztarda francuska",
+      "aliases": [
+        "musztarda z ziarnami"
+      ],
+      "nameSource": "Moutarde à l'ancienne",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11021"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 142
+      },
+      "allergens": [
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka gryczana",
+      "nameSource": "Farine de sarrasin",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9540"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 348
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka kukurydziana",
+      "nameSource": "Farine de maïs",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9545"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 362
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka orkiszowa",
+      "nameSource": "Farine d'épeautre (grand épeautre)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9480"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 352
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka pszenna",
+      "aliases": [
+        "mąka"
+      ],
+      "nameSource": "Farine de blé tendre ou froment T65",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9435"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 346
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka pszenna pełnoziarnista",
+      "nameSource": "Farine de blé tendre ou froment T150",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9415"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 342
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka ryżowa",
+      "nameSource": "Farine de riz",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9520"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 357
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka z ciecierzycy",
+      "nameSource": "Farine de pois chiche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9580"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 359
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "mąka żytnia",
+      "nameSource": "Farine de seigle T85",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9532"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 345
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "młode ziemniaki",
+      "nameSource": "Pomme de terre nouvelle ou primeur, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "4023"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 76.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "napój migdałowy",
+      "aliases": [
+        "mleko migdałowe"
+      ],
+      "nameSource": "Boisson à l'amande, nature, sans sucres ajoutés, non enrichie, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18107"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 35.8
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "napój owsiany",
+      "aliases": [
+        "mleko owsiane"
+      ],
+      "nameSource": "Boisson à l'avoine, nature, sans sucres ajoutés, non enrichie, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18899"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 41
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "napój ryżowy",
+      "aliases": [
+        "mleko ryżowe"
+      ],
+      "nameSource": "Boisson au riz, nature, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18904"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 52.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "napój sojowy",
+      "aliases": [
+        "mleko sojowe"
+      ],
+      "nameSource": "Boisson au soja, nature, non enrichie, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "18900"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 42.4
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "nasiona chia",
+      "aliases": [
+        "chia"
+      ],
+      "nameSource": "Chia, graine, séchée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15047"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 454
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "natka pietruszki",
+      "aliases": [
+        "pietruszka"
+      ],
+      "nameSource": "Persil, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11014"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 42.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "nektarynka",
+      "aliases": [
+        "nektarynki"
+      ],
+      "nameSource": "Nectarine ou brugnon, jaune, chair et peau, sans noyau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13148"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 49.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ocet",
+      "nameSource": "Vinaigre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11018"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 22.5
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ocet balsamiczny",
+      "nameSource": "Vinaigre balsamique",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11091"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 91.7
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ocet winny",
+      "nameSource": "Vinaigre de vin rouge",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11220"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 20.6
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ogórek",
+      "aliases": [
+        "ogórki",
+        "ogórek zielony"
+      ],
+      "nameSource": "Concombre, chair et peau, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20019"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 16.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "olej kokosowy",
+      "nameSource": "Huile ou graisse de coco, vierge",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "16050"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 899
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "olej lniany",
+      "nameSource": "Huile de lin",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "17180"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 900
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "olej rzepakowy",
+      "aliases": [
+        "olej"
+      ],
+      "nameSource": "Huile de colza",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "17130"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 900
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "olej sezamowy",
+      "nameSource": "Huile de sésame",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "17400"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 900
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "olej słonecznikowy",
+      "nameSource": "Huile de tournesol",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "17440"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 900
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "oliwa z oliwek",
+      "aliases": [
+        "oliwa"
+      ],
+      "nameSource": "Huile d'olive vierge extra",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "17270"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 899
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "oliwki czarne",
+      "nameSource": "Olive noire, en saumure, égouttée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13032"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 173
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "oliwki zielone",
+      "aliases": [
+        "oliwki"
+      ],
+      "nameSource": "Olive verte, en saumure, égouttée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13033"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 164
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "oregano",
+      "nameSource": "Origan, séché",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11035"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 265
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orkisz",
+      "nameSource": "Épeautre, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9001"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 344
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy brazylijskie",
+      "nameSource": "Noix du Brésil ou noix d'Amazonie, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15008"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 701
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy laskowe",
+      "nameSource": "Noisette, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15004"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 632
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy makadamia",
+      "nameSource": "Noix de macadamia, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15027"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 757
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy nerkowca",
+      "aliases": [
+        "nerkowce"
+      ],
+      "nameSource": "Noix de cajou, grillée, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15054"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 618
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy pekan",
+      "nameSource": "Noix de pécan, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15026"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 727
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzechy włoskie",
+      "nameSource": "Noix, cerneau, séchée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15005"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 709
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzeszki piniowe",
+      "nameSource": "Pignon de pin",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15025"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 712
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "orzeszki ziemne",
+      "aliases": [
+        "arachidy"
+      ],
+      "nameSource": "Cacahuète, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15001"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 623
+      },
+      "allergens": [
+        "peanuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "paluszki surimi",
+      "aliases": [
+        "surimi"
+      ],
+      "nameSource": "Surimi, bâtonnets, tranche ou râpé saveur crabe",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26046"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 117
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "crustaceans",
+        "eggs",
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pancetta",
+      "nameSource": "Pancetta ou poitrine roulée sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28858"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 349
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "panga",
+      "nameSource": "Pangas, poisson-chat, machoiron, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "27017"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 65.2
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryczka chili",
+      "aliases": [
+        "chili świeże"
+      ],
+      "nameSource": "Piment, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20151"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 37.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryka",
+      "nameSource": "Poivron, vert, jaune ou rouge, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20041"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 22.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryka czerwona",
+      "nameSource": "Poivron rouge, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20087"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 33.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryka słodka mielona",
+      "aliases": [
+        "papryka w proszku"
+      ],
+      "nameSource": "Paprika, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11049"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 318
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryka zielona",
+      "nameSource": "Poivron vert, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20085"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 22.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "papryka żółta",
+      "nameSource": "Poivron jaune, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20168"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 29.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "parmezan",
+      "nameSource": "Parmesan",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12120"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 411
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "parówki",
+      "aliases": [
+        "parówka"
+      ],
+      "nameSource": "Saucisse de Francfort",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "30134"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 279
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "passata",
+      "aliases": [
+        "passata pomidorowa"
+      ],
+      "nameSource": "Tomate, coulis, appertisé (purée de tomates mi-réduite à 11%)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20260"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 45.5
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pasternak",
+      "nameSource": "Panais, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20181"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 67.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pestki dyni",
+      "nameSource": "Courge, graine, séchée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15064"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 618
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pesto",
+      "nameSource": "Sauce pesto, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11179"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 370
+      },
+      "allergens": [
+        "milk",
+        "treeNuts"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pieczarki",
+      "aliases": [
+        "pieczarka"
+      ],
+      "nameSource": "Champignon de Paris ou champignon de couche, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20056"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 21
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pieprz cayenne",
+      "aliases": [
+        "chili mielone"
+      ],
+      "nameSource": "Poivre de Cayenne ou piment de Cayenne, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11088"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 376
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pieprz czarny",
+      "aliases": [
+        "pieprz"
+      ],
+      "nameSource": "Poivre noir, poudre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11015"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 331
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pierś z indyka",
+      "aliases": [
+        "filet z indyka"
+      ],
+      "nameSource": "Dinde, escalope crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36304"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 108
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "pierś z kurczaka",
+      "aliases": [
+        "filet z kurczaka"
+      ],
+      "nameSource": "Poulet, filet sans peau cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36017"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 110
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "pietruszka suszona",
+      "nameSource": "Persil, séché",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11024"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 291
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pistacje",
+      "nameSource": "Pistache, grillée, sans sel ajouté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15044"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 631
+      },
+      "allergens": [
+        "treeNuts"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pita",
+      "nameSource": "Pain pita",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7180"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 249
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "polędwica wołowa",
+      "nameSource": "Boeuf, filet cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "6116"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 132
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "polędwiczka wieprzowa",
+      "nameSource": "Porc, filet mignon cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28204"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 123
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "pomarańcza",
+      "aliases": [
+        "pomarańcze"
+      ],
+      "nameSource": "Orange, chair sans peau, sans pépins, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13034"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 42
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pomidor",
+      "aliases": [
+        "pomidory"
+      ],
+      "nameSource": "Tomate sans précision, crue (aliment moyen)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20385"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 19.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pomidor koktajlowy",
+      "aliases": [
+        "pomidorki koktajlowe",
+        "pomidory koktajlowe"
+      ],
+      "nameSource": "Tomate cerise, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20172"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 31.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pomidory z puszki",
+      "aliases": [
+        "pomidory krojone",
+        "pomidory pelati"
+      ],
+      "nameSource": "Tomate, pelée, appertisée, au jus, non égouttée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20137"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 21.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "por",
+      "aliases": [
+        "pory"
+      ],
+      "nameSource": "Poireau, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20039"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 30.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "proszek do pieczenia",
+      "nameSource": "Levure chimique ou poudre à lever",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11046"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 108
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "pstrąg",
+      "nameSource": "Truite arc en ciel, élevage, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "27009"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 132
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "płatki owsiane",
+      "aliases": [
+        "owsianka"
+      ],
+      "nameSource": "Flocons d'avoine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "32140"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 369
+      },
+      "allergens": [
+        "cerealsWithGluten"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rabarbar",
+      "nameSource": "Rhubarbe, tige, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13047"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 18.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rodzynki",
+      "nameSource": "Raisin sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13046"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 322
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rozmaryn suszony",
+      "nameSource": "Romarin, séché",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11036"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 328
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rozmaryn świeży",
+      "aliases": [
+        "rozmaryn"
+      ],
+      "nameSource": "Romarin, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11068"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 121
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rukola",
+      "aliases": [
+        "rokietta"
+      ],
+      "nameSource": "Roquette, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20217"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 27.9
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ryż basmati",
+      "aliases": [
+        "ryż jaśminowy"
+      ],
+      "nameSource": "Riz thaï ou basmati, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9119"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 351
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ryż biały",
+      "aliases": [
+        "ryż"
+      ],
+      "nameSource": "Riz blanc, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9100"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 350
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ryż brązowy",
+      "aliases": [
+        "ryż pełnoziarnisty"
+      ],
+      "nameSource": "Riz complet, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9102"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 350
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rzepa",
+      "nameSource": "Navet, pelé, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20064"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 25.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "rzodkiewka",
+      "aliases": [
+        "rzodkiewki"
+      ],
+      "nameSource": "Radis rouge, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20045"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 11
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "salami",
+      "nameSource": "Saucisson sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "30300"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 418
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "sandacz",
+      "nameSource": "Sandre, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "27024"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 87.2
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sardynki w oleju",
+      "aliases": [
+        "sardynki"
+      ],
+      "nameSource": "Sardine, à l'huile, appertisée, égouttée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26034"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 217
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sałata",
+      "aliases": [
+        "sałata masłowa"
+      ],
+      "nameSource": "Laitue, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20031"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 14.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sałata lodowa",
+      "nameSource": "Laitue iceberg, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20200"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 17.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sałata rzymska",
+      "nameSource": "Laitue romaine, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20171"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 17.2
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "schab",
+      "nameSource": "Porc, carré cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28104"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 146
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "seitan",
+      "nameSource": "Seitan, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "25598"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 134
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "seler korzeniowy",
+      "aliases": [
+        "seler"
+      ],
+      "nameSource": "Céleri-rave, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20055"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 26.3
+      },
+      "allergens": [
+        "celery"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "seler naciowy",
+      "nameSource": "Céleri branche, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20023"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 15.4
+      },
+      "allergens": [
+        "celery"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ser ementaler",
+      "aliases": [
+        "ementaler"
+      ],
+      "nameSource": "Emmental ou emmenthal",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12115"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 373
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ser kozi",
+      "nameSource": "Fromage de chèvre bûche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12812"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 285
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "ser typu feta",
+      "aliases": [
+        "ser sałatkowy"
+      ],
+      "nameSource": "Fromage type feta, au lait de vache 100%",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "12060"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 273
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "serek homogenizowany naturalny",
+      "nameSource": "Fromage blanc, nature, 2-3% MG",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19646"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 75.7
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sezam",
+      "aliases": [
+        "ziarna sezamu"
+      ],
+      "nameSource": "Sésame, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15010"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 606
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "siemię lniane",
+      "aliases": [
+        "len"
+      ],
+      "nameSource": "Lin, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15034"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 528
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "skrobia kukurydziana",
+      "nameSource": "Amidon de maïs ou fécule de maïs",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "9510"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 365
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "skrobia ziemniaczana",
+      "aliases": [
+        "mąka ziemniaczana"
+      ],
+      "nameSource": "Fécule de pomme de terre",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "4090"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 348
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "skrzydełka z kurczaka",
+      "nameSource": "Poulet, aile, viande et peau crues",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36023"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 181
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "soczewica czerwona",
+      "nameSource": "Lentille corail, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20535"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 328
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "soczewica z puszki",
+      "nameSource": "Lentille, cuisinée, appertisée, égouttée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20510"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 90.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "soczewica zielona",
+      "aliases": [
+        "soczewica"
+      ],
+      "nameSource": "Lentille verte, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20585"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 327
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "soja",
+      "aliases": [
+        "ziarna soi"
+      ],
+      "nameSource": "Soja, graine entière",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20901"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 441
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sok z cytryny",
+      "nameSource": "Jus de citron, pur jus",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "2028"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 29.4
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "sos sojowy",
+      "nameSource": "Sauce soja, préemballée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11104"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 39.9
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "stek wołowy",
+      "nameSource": "Boeuf, steak ou bifteck cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "6201"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 229
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "suszone śliwki",
+      "aliases": [
+        "śliwki suszone"
+      ],
+      "nameSource": "Pruneau, sans noyau, sec",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13042"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 229
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "syrop klonowy",
+      "nameSource": "Sirop d'érable",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "31034"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 269
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szalotka",
+      "nameSource": "Échalote, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20097"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 61.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szczypiorek",
+      "nameSource": "Ciboule ou ciboulette, fraîche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11003"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 30.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szparagi białe",
+      "nameSource": "Asperge, blanche ou violette, pelée, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20282"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 21
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szparagi zielone",
+      "aliases": [
+        "szparagi"
+      ],
+      "nameSource": "Asperge, verte, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20279"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 24.7
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szpinak",
+      "nameSource": "Épinard, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20059"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 33.3
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "szynka gotowana",
+      "aliases": [
+        "szynka"
+      ],
+      "nameSource": "Jambon cuit, supérieur",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28900"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 113
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "szynka parmeńska",
+      "nameSource": "Jambon sec de Parme",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28844"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 248
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "szynka surowa wędzona",
+      "nameSource": "Jambon cru fumé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28801"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 246
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "szynka z indyka",
+      "nameSource": "Jambon de dinde ou blanc de dinde en tranche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28964"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 99.3
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "soybeans",
+        "milk",
+        "celery",
+        "mustard",
+        "sulphites"
+      ],
+      "dietTags": []
+    },
+    {
+      "name": "sól",
+      "nameSource": "Sel blanc alimentaire, non iodé, non fluoré (marin, ignigène ou gemme)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11017"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 0
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "słonecznik",
+      "aliases": [
+        "pestki słonecznika"
+      ],
+      "nameSource": "Tournesol, graine",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15011"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 653
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tahini",
+      "aliases": [
+        "pasta sezamowa"
+      ],
+      "nameSource": "Tahin ou purée de sésame",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15203"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 631
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tempeh",
+      "nameSource": "Tempeh",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20917"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 157
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tilapia",
+      "nameSource": "Tilapia, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "27019"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 91.6
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tofu",
+      "nameSource": "Tofu nature, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20904"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 147
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tofu jedwabiste",
+      "nameSource": "Tofu soyeux, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20906"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 54.3
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tofu wędzone",
+      "nameSource": "Tofu fumé, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "20912"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 164
+      },
+      "allergens": [
+        "soybeans"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tortilla kukurydziana",
+      "nameSource": "Tortilla souple (à garnir), à base de maïs",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7813"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 316
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tortilla pszenna",
+      "aliases": [
+        "tortilla"
+      ],
+      "nameSource": "Tortilla souple (à garnir), à base de blé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "7815"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 320
+      },
+      "allergens": [
+        "cerealsWithGluten",
+        "lupin"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "truskawki",
+      "aliases": [
+        "truskawka"
+      ],
+      "nameSource": "Fraise, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13014"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 35.1
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tuńczyk w oleju",
+      "nameSource": "Thon à l'huile de tournesol, entier, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26180"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 206
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tuńczyk w sosie własnym",
+      "aliases": [
+        "tuńczyk z puszki"
+      ],
+      "nameSource": "Thon, au naturel, appertisé, égoutté",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26039"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 143
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tymianek suszony",
+      "nameSource": "Thym, séché",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11038"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 285
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "tymianek świeży",
+      "aliases": [
+        "tymianek"
+      ],
+      "nameSource": "Thym, frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11070"
+        }
+      ],
+      "perishable": true,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 107
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "udo z indyka",
+      "nameSource": "Dinde, cuisse, viande crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36307"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 108
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "udo z kurczaka bez skóry",
+      "nameSource": "Poulet, cuisse, viande crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36024"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 114
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "udo z kurczaka ze skórą",
+      "aliases": [
+        "udko z kurczaka"
+      ],
+      "nameSource": "Poulet, cuisse, viande et peau crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "36002"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 192
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "wieprzowina mielona",
+      "aliases": [
+        "mięso mielone wieprzowe"
+      ],
+      "nameSource": "Porc, maigre 80/20 cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28476"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 293
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "winogrona",
+      "nameSource": "Raisin cru (aliment moyen)",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13395"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 71
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "wiórki kokosowe",
+      "nameSource": "Noix de coco, chair, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "15007"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 692
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "wołowina gulaszowa",
+      "nameSource": "Boeuf, à bourguignon ou pot-au-feu, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "6231"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 164
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "wołowina mielona",
+      "aliases": [
+        "mięso mielone wołowe"
+      ],
+      "nameSource": "Boeuf, steak haché 10% MG cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "6252"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 170
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "wątróbka drobiowa",
+      "nameSource": "Foie, poulet, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "40111"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 114
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "wątróbka wieprzowa",
+      "nameSource": "Foie, porc, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "40119"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 124
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "ziemniaki",
+      "aliases": [
+        "ziemniak",
+        "kartofle"
+      ],
+      "nameSource": "Pomme de terre, sans peau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "4008"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 80
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "zioła prowansalskie",
+      "nameSource": "Herbes de Provence, séchées",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11060"
+        }
+      ],
+      "perishable": false,
+      "seasoning": true,
+      "nutrients": {
+        "kcalPer100g": 283
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "łopatka wieprzowa",
+      "nameSource": "Porc, épaule crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28001"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 178
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "łosoś",
+      "nameSource": "Saumon, élevage, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26036"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 193
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "łosoś wędzony",
+      "nameSource": "Saumon fumé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26037"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 184
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "śledź",
+      "nameSource": "Hareng, cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26011"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 176
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "śledź marynowany",
+      "nameSource": "Hareng mariné ou rollmops, préemballé",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "26010"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 189
+      },
+      "allergens": [
+        "fish"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "śliwki",
+      "aliases": [
+        "śliwka"
+      ],
+      "nameSource": "Prune, sans noyau, crue",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13100"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 51.6
+      },
+      "allergens": [],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "śmietana",
+      "aliases": [
+        "śmietana 18%",
+        "kwaśna śmietana"
+      ],
+      "nameSource": "Crème 12 à 25% MG, légère, épaisse, rayon frais",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19431"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 162
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "śmietanka 30%",
+      "aliases": [
+        "śmietanka",
+        "kremówka"
+      ],
+      "nameSource": "Crème 30% MG, fluide, UHT",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "19417"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 293
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "żeberka wieprzowe",
+      "nameSource": "Porc, travers cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "28400"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 237
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "żelatyna",
+      "nameSource": "Gélatine, sèche",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "11007"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 348
+      },
+      "allergens": [],
+      "dietTags": []
+    },
+    {
+      "name": "żurawina suszona",
+      "aliases": [
+        "żurawina"
+      ],
+      "nameSource": "Canneberge ou cranberry, séchée, sucrée",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "13178"
+        }
+      ],
+      "perishable": false,
+      "nutrients": {
+        "kcalPer100g": 332
+      },
+      "allergens": [
+        "sulphites"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan",
+        "pescatarian"
+      ]
+    },
+    {
+      "name": "żółtko",
+      "aliases": [
+        "żółtka"
+      ],
+      "nameSource": "Oeuf, jaune (jaune d'oeuf), cru",
+      "sources": [
+        {
+          "type": "ciqual",
+          "id": "22002"
+        }
+      ],
+      "perishable": true,
+      "nutrients": {
+        "kcalPer100g": 307
+      },
+      "allergens": [
+        "eggs"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "pescatarian"
+      ]
+    }
+  ]
+}

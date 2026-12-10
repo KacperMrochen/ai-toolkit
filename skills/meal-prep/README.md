@@ -28,7 +28,7 @@ pip install reportlab
 
 **ZIP for Claude and ChatGPT, on a phone too:** [meal-prep.zip](https://raw.githubusercontent.com/KacperMrochen/ai-toolkit/main/skills/meal-prep.zip)
 
-Follow the [install steps in the main README](../../README.md#install-a-skill) with `<skill>` = `meal-prep`. What's specific to this skill:
+Follow the [install steps in the main README](../../README.md#install) with `<skill>` = `meal-prep`. What's specific to this skill:
 
 | Platform | Status |
 |---|---|

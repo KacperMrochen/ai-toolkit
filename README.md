@@ -4,9 +4,9 @@ Skills I use to automate day-to-day work with AI agents and chatbots. They follo
 
 ## Skills
 
-| Skill | What it does |
-|---|---|
-| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. |
+| Skill | What it does | ZIP |
+|---|---|---|
+| [meal-prep](skills/meal-prep/) | Meal planner in the chat (EN/PL/ES): computes a kcal target, checks the plan with code, and delivers a PDF with recipes and a shopping list. | [meal-prep.zip](https://github.com/KacperMrochen/ai-toolkit/raw/main/dist/meal-prep.zip) |
 
 Each skill's folder has its own README with what it needs and how to use it.
 
@@ -14,13 +14,15 @@ Each skill's folder has its own README with what it needs and how to use it.
 
 The steps below use `<skill>` for the skill's folder name, for example `meal-prep`.
 
-Get the skill folder from a clone:
+**Chat apps (Claude, ChatGPT), including on a phone:** download the skill's ZIP from the table above, or from `dist/<skill>.zip`. It's ready to upload, so you don't need a clone or a computer.
+
+**Agents on your machine (Claude Code, Gemini CLI, …):** get the skill folder from a clone:
 
 ```bash
 git clone https://github.com/KacperMrochen/ai-toolkit
 ```
 
-Chat apps want a ZIP with the skill folder at its root (`<skill>/SKILL.md`), not the files on their own and not the whole repo:
+To build a ZIP yourself, put the skill folder at its root (`<skill>/SKILL.md`). A ZIP with only the files, or of the whole repo, is rejected:
 
 ```bash
 cd ai-toolkit/skills && zip -r <skill>.zip <skill>
